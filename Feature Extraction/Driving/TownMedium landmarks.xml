@@ -1,0 +1,2447 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Tags>
+	<Actor Position="36940.0,53695.0,3600.0" Name="StreetSign_Scaled4_10005">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="31130.0,-14250.0,3600.0" Name="StreetSign_Scaled103">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="56920.0,55680.0,4170.0" Name="SM_Prop_LargeSign_BowlingPin_6711">
+		<Tag>Landmark</Tag>
+		<Tag>bowling</Tag>
+	</Actor>
+	<Actor Position="24100.0,60700.0,3600.0" Name="RoundOfficeBase4_6932">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="76800.0,28100.0,4000.0" Name="SM_SignLibrary_7279">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="49500.0,57450.0,4100.0" Name="SM_Prop_LargeSign_Milkshake_6169">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="17477.5,93170.0,4240.0" Name="SM_Prop_LargeSign_Icecream_8453">
+		<Tag>Landmark</Tag>
+		<Tag>icecream</Tag>
+	</Actor>
+	<Actor Position="16400.0,24910.0,3600.0" Name="StreetSign_Scaled82_39983">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="21340.0,-450.0,3600.0" Name="StreetSign_Scaled59_18147">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="-1245.0,-13880.0,4265.0" Name="dumpster_5978">
+		<Tag>Landmark</Tag>
+		<Tag>junkpile</Tag>
+	</Actor>
+	<Actor Position="61290.0,21390.0,5660.0" Name="SM_Prop_LargeSign_Donut_7506">
+		<Tag>Landmark</Tag>
+		<Tag>sculpture</Tag>
+	</Actor>
+	<Actor Position="68190.0,55640.0,3900.0" Name="SM_Prop_Sign_Chinese_Noodles_01_6155">
+		<Tag>Landmark</Tag>
+		<Tag>Noodles</Tag>
+	</Actor>
+	<Actor Position="38350.0,65050.0,3586.311" Name="SM_Prop_HotdogStand_6147">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="49600.0,56500.0,3850.0" Name="SM_Prop_LargeSign_Coffee_6160">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="51560.214844,86791.171875,3600.0" Name="TriggerBox3_8" Extent="3561.21582,3313.171631,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>East Side</Tag>
+	</Actor>
+	<Actor Position="950.0,22600.0,3600.0" Name="Fence_A_Open2">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="11470.0,9510.0,3600.0" Name="StreetSign_Scaled91_64026">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="62270.0,-85810.0,4750.0" Name="BP_Fence11">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="68140.0,-86190.0,4480.0" Name="BP_Fence10">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="57960.0,-85510.0,4460.0" Name="BP_Fence13">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="60250.0,-85680.0,4800.0" Name="BP_Fence12">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="82650.0,76350.0,3600.0" Name="StreetSign_Scaled51_106192">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="44450.0,61750.0,3600.0" Name="SM_BuildingDark_6098">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="29000.0,63700.0,3600.0" Name="SM_ConstructionSite_01_6228">
+		<Tag>Landmark</Tag>
+		<Tag>construction</Tag>
+	</Actor>
+	<Actor Position="47870.0,89730.0,3600.0" Name="StreetSign_BP5">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="61600.0,69855.0,3900.0" Name="Bp_SignText82_10568">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="41650.0,57950.0,3600.0" Name="SM_BuildingBright_03_6107">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="44270.0,28930.0,3900.0" Name="SM_Bld_Shop_Cover_854">
+		<Tag>Landmark</Tag>
+		<Tag>deli</Tag>
+	</Actor>
+	<Actor Position="20950.0,77830.0,3960.0" Name="SM_Bld_Shop_Cover_5991">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="-15645.0,-39300.0,7575.0" Name="BP_House_Var02_2546">
+		<Tag>Landmark</Tag>
+		<Tag>windmill</Tag>
+	</Actor>
+	<Actor Position="9362.938,31591.824,4400.0" Name="SM_Prop_LargeSign_Popcorn_2">
+		<Tag>Landmark</Tag>
+		<Tag>movies</Tag>
+	</Actor>
+	<Actor Position="1850.0,24350.0,3600.0" Name="Hedge_Long_B2">
+		<Tag>Landmark</Tag>
+		<Tag>hedge</Tag>
+	</Actor>
+	<Actor Position="50800.0,87100.0,3600.0" Name="SM_Bld_Station_7">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="6540.0,-510.0,3600.0" Name="StreetSign_Scaled57_122438">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="48000.0,74750.0,3600.0" Name="StreetSign_Scaled15_33088">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="74510.0,75295.0,3900.0" Name="SM_Bld_Shop_Cover_03_6151">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="52700.0,86500.0,3600.0" Name="SM_Bld_Station_9">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="6980.0,26760.0,3850.0" Name="SM_Prop_Sign_Barber_6517">
+		<Tag>Landmark</Tag>
+		<Tag>barber</Tag>
+	</Actor>
+	<Actor Position="63755.0,-77590.0,4485.0" Name="OpenBarn_OpenBarn_6011">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="-520.0,9020.0,3600.0" Name="StreetSign_Scaled55_118180">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="80620.0,65580.0,3970.0" Name="SM_Bld_Cover_21">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="-10500.0,-13000.0,5175.0" Name="StreetSign_Scaled97_79160">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="9485.0,30470.0,3940.0" Name="Bp_SignText129">
+		<Tag>Landmark</Tag>
+		<Tag>movies</Tag>
+	</Actor>
+	<Actor Position="43470.0,99060.0,3600.0" Name="StreetSign_Scaled35_71810">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="73420.0,67250.0,3880.0" Name="Bp_SignText92_15685">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="27660.0,95150.0,3880.0" Name="Bp_SignText109_24504">
+		<Tag>Landmark</Tag>
+		<Tag>candy_shop</Tag>
+	</Actor>
+	<Actor Position="58754.32,43126.633,3613.184" Name="TriggerBox_2" Extent="36001.473,8134.355,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>River</Tag>
+	</Actor>
+	<Actor Position="24950.0,77830.0,3960.0" Name="SM_Bld_Shop_Cover_22">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="23950.0,77830.0,3960.0" Name="SM_Bld_Shop_Cover_21">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="23450.0,77830.0,3960.0" Name="SM_Bld_Shop_Cover_20">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="21000.0,38565.0,3590.0" Name="prop_pergola3_6952">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="17545.0,53160.0,3586.311" Name="SM_Prop_HotdogStand_6932">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="-550.0,71155.0,3600.0" Name="TriggerBox7_20" Extent="4656.668945,17206.369141,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>West Side</Tag>
+	</Actor>
+	<Actor Position="6825.0,39765.0,3600.0" Name="TriggerBox8_2" Extent="10068.433,14249.349,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Midtown</Tag>
+	</Actor>
+	<Actor Position="-1000.0,68380.0,3950.0" Name="SM_Bld_OfficeOld_Large_Roof_65">
+		<Tag>Landmark</Tag>
+		<Tag>train_station</Tag>
+	</Actor>
+	<Actor Position="55100.0,73340.0,3910.0" Name="SM_Bld_Shop_Cover_6902">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="-1000.0,66880.0,3950.0" Name="SM_Bld_OfficeOld_Large_Roof_66">
+		<Tag>Landmark</Tag>
+		<Tag>train_station</Tag>
+	</Actor>
+	<Actor Position="-2521.23,62358.75,3950.0" Name="SM_Bld_OfficeOld_Large_Roof_69">
+		<Tag>Landmark</Tag>
+		<Tag>train_station</Tag>
+	</Actor>
+	<Actor Position="-2521.225,60858.746,3950.0" Name="SM_Bld_OfficeOld_Large_Roof_68">
+		<Tag>Landmark</Tag>
+		<Tag>train_station</Tag>
+	</Actor>
+	<Actor Position="83460.0,68540.0,3885.0" Name="Bp_SignText77">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="80635.0,66480.0,3885.0" Name="Bp_SignText75">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="20850.0,93250.0,3600.0" Name="SM_Bld_OfficeOld_Large_Base_7549">
+		<Tag>Landmark</Tag>
+		<Tag>museum</Tag>
+	</Actor>
+	<Actor Position="6250.0,43250.0,3600.0" Name="SM_Bld_CityHall_7246">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="-500.0,73130.0,3600.0" Name="StreetSign_Scaled23_48274">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="77335.0,70275.0,3915.0" Name="Bp_SignText94">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="52080.0,60075.0,3930.0" Name="Bp_SignText97_17196">
+		<Tag>Landmark</Tag>
+		<Tag>movies</Tag>
+	</Actor>
+	<Actor Position="74895.0,75915.0,3600.0" Name="StreetSign_Scaled50_103939">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="36160.0,99060.0,3600.0" Name="StreetSign_Scaled34_70529">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="44500.0,10000.0,3600.0" Name="SM_Bld_Station_5964">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="50200.0,85400.0,3600.0" Name="SM_Bld_Station_7264">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="51000.0,84600.0,3600.0" Name="SM_Bld_Station_7261">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="44500.0,9100.0,3600.0" Name="SM_Bld_Station_5961">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="3150.0,60490.0,3865.0" Name="SM_Prop_Sign_Bar_01_7358">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="62380.0,2010.001,3600.0" Name="WallBrick_A_Short_Long19">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="10380.0,61640.0,3600.0" Name="StreetSign_Scaled26_54209">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="76000.0,27400.0,4000.0" Name="SM_SignLibrary_4">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="79700.0,23600.0,4000.0" Name="SM_SignLibrary_5">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="21329.998,14349.99,3600.0" Name="Fence_A_Long65">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="21330.008,13449.992,3600.0" Name="Fence_A_Long66">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="21330.01,12549.992,3600.0" Name="Fence_A_Long67">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="79950.0,26650.0,3600.0" Name="SM_Bld_OfficeRound_7255">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="17060.0,80170.0,4005.0" Name="Bp_SignText112_26609">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="81080.0,72520.0,3960.0" Name="SM_Bld_Cover_01_6352">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="34300.0,92550.0,3600.0" Name="SM_Bld_Station_35">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="63855.0,34145.0,3595.0" Name="trampoline_6986">
+		<Tag>Landmark</Tag>
+		<Tag>playground</Tag>
+	</Actor>
+	<Actor Position="34300.0,93450.0,3600.0" Name="SM_Bld_Station_36">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="16430.0,54710.0,3600.0" Name="StreetSign_Scaled2_5427">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="75230.0,5700.0,3600.0" Name="StreetSign_Scaled87_54758">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="24390.0,-13010.0,3730.0" Name="Rock_N_6040">
+		<Tag>Landmark</Tag>
+		<Tag>rock</Tag>
+	</Actor>
+	<Actor Position="53550.0,62120.0,3600.0" Name="StreetSign_Scaled13_29248">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="40900.0,93300.0,3600.0" Name="SquareOfficeBase16_5937">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="-1480.0,91150.0,4035.0" Name="Bp_SignText114_28543">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="48450.0,99060.0,3600.0" Name="StreetSign_Scaled36_73777">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="2375.0,75887.5,4250.0" Name="SM_Prop_LargeSign_Donut_01_7097">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="49500.0,57350.0,4100.0" Name="SM_Prop_LargeSign_Icecream_6166">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="76745.0,70275.0,3915.0" Name="Bp_SignText93_16034">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="66070.0,5950.0,3600.0" Name="StreetSign_Scaled88_57443">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="68450.0,32290.0,3600.0" Name="SM_BasketballCourt_3">
+		<Tag>Landmark</Tag>
+		<Tag>basketball</Tag>
+	</Actor>
+	<Actor Position="46930.0,9470.0,3600.0" Name="SM_BasketballCourt_4">
+		<Tag>Landmark</Tag>
+		<Tag>basketball</Tag>
+	</Actor>
+	<Actor Position="22350.0,94750.0,3950.0" Name="SM_Bld_OfficeOld_Large_Roof_32">
+		<Tag>Landmark</Tag>
+		<Tag>museum</Tag>
+	</Actor>
+	<Actor Position="48790.0,13130.0,3600.0" Name="StreetSign_Scaled78_159155">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="53100.0,93905.0,4200.0" Name="Bp_SignText67_3591">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="-19150.0,13405.0,3600.0" Name="TriggerBox15_27" Extent="18500.498,14052.924,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Nature</Tag>
+	</Actor>
+	<Actor Position="55000.0,73370.0,4070.0" Name="SM_Prop_LargeSign_Taco_01_7072">
+		<Tag>Landmark</Tag>
+		<Tag>taco</Tag>
+	</Actor>
+	<Actor Position="27700.0,94800.0,3600.0" Name="SM_Bld_Shop_46">
+		<Tag>Landmark</Tag>
+		<Tag>candy_shop</Tag>
+	</Actor>
+	<Actor Position="52709.992,84123.93,4055.0" Name="SM_Prop_Sign_Police_4">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="38500.0,92990.0,3870.0" Name="SM_Prop_LargeSign_BowlingPin_5997">
+		<Tag>Landmark</Tag>
+		<Tag>sculpture</Tag>
+	</Actor>
+	<Actor Position="25150.0,97050.0,3586.311" Name="SM_Prop_HotdogStand_7754">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="59090.0,55600.0,3880.0" Name="SM_Prop_LargeSign_Coffee_6700">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="50835.0,60390.0,3930.0" Name="Bp_SignText98">
+		<Tag>Landmark</Tag>
+		<Tag>movies</Tag>
+	</Actor>
+	<Actor Position="47970.0,82950.0,3600.0" Name="StreetSign_Scaled16_34981">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="44500.0,8700.0,4000.0" Name="SM_Prop_Sign_Police_5969">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="24420.0,-13060.0,3510.0" Name="Rock_I_6036">
+		<Tag>Landmark</Tag>
+		<Tag>rock</Tag>
+	</Actor>
+	<Actor Position="15899.992,93990.0,3920.0" Name="SM_Prop_LargeSign_Taco_8299">
+		<Tag>Landmark</Tag>
+		<Tag>taco</Tag>
+	</Actor>
+	<Actor Position="-490.0,68170.0,3600.0" Name="StreetSign_Scaled24_50115">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="64830.0,-83065.0,4360.0" Name="Windmill_Windmill_6024">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="66620.43,-77159.648,4906.928" Name="ChickenCoop_ChickenCoop_6016">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="61680.0,58430.0,3910.0" Name="SM_Bld_Shop_Cover_6652">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="3260.0,87370.0,5545.0" Name="SM_Prop_Billboard_Sign_7131">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="82660.0,54200.0,3600.0" Name="StreetSign_Scaled11_24610">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="58670.0,55590.0,3890.0" Name="SM_Bld_Shop_Cover_6658">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="14200.0,72700.0,3600.0" Name="SM_BuildingDark_6587">
+		<Tag>Landmark</Tag>
+		<Tag>antenna</Tag>
+	</Actor>
+	<Actor Position="-630.0,-14115.0,4250.0" Name="SM_RetroVending_5994">
+		<Tag>Landmark</Tag>
+		<Tag>junkpile</Tag>
+	</Actor>
+	<Actor Position="15280.0,27029.998,3900.0" Name="SM_Prop_Sign_Pizza_10">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="6700.0,39040.0,3925.0" Name="SM_Prop_Sign_Pizza_11">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="44215.0,12175.0,3925.0" Name="SM_Prop_Sign_Pizza_12">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="44665.0,11645.0,3925.0" Name="SM_Prop_Sign_Pizza_13">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="-1150.007,99400.008,3925.0" Name="SM_Prop_Sign_Pizza_14">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="-619.996,99849.992,3925.0" Name="SM_Prop_Sign_Pizza_15">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="41970.0,-510.0,3600.0" Name="StreetSign_Scaled79_20112">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="1050.0,24350.0,3600.0" Name="Hedge_Short_C_6077">
+		<Tag>Landmark</Tag>
+		<Tag>hedge</Tag>
+	</Actor>
+	<Actor Position="55170.0,73300.0,3920.0" Name="SM_Prop_LargeSign_Taco_7075">
+		<Tag>Landmark</Tag>
+		<Tag>taco</Tag>
+	</Actor>
+	<Actor Position="69340.0,76620.0,3600.0" Name="StreetSign_Scaled49_101650">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="49870.0,64475.0,4085.0" Name="Bp_SignText88_13391">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="-990.0,55610.0,4415.0" Name="Bp_SignText121_31788">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="17600.0,3100.0,3600.0" Name="Hedge_Short_E15">
+		<Tag>Landmark</Tag>
+		<Tag>hedge</Tag>
+	</Actor>
+	<Actor Position="11350.0,49850.0,3600.0" Name="SM_BuildingBrown_03_7311">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="25339.988,77683.555,4200.0" Name="SM_Prop_Sign_Hotel_9">
+		<Tag>Landmark</Tag>
+		<Tag>hotel</Tag>
+	</Actor>
+	<Actor Position="80850.0,60900.0,4090.0" Name="SM_Prop_Sign_Hotel_2">
+		<Tag>Landmark</Tag>
+		<Tag>hotel</Tag>
+	</Actor>
+	<Actor Position="720.0,97900.0,3600.0" Name="StreetSign_Scaled30_62235">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="20570.0,77680.0,4200.0" Name="SM_Prop_Sign_Hotel_6">
+		<Tag>Landmark</Tag>
+		<Tag>hotel</Tag>
+	</Actor>
+	<Actor Position="22743.207,77856.773,4200.0" Name="SM_Prop_Sign_Hotel_7">
+		<Tag>Landmark</Tag>
+		<Tag>hotel</Tag>
+	</Actor>
+	<Actor Position="65650.0,67400.0,4100.0" Name="SM_Prop_Sign_Hotel_4">
+		<Tag>Landmark</Tag>
+		<Tag>hotel</Tag>
+	</Actor>
+	<Actor Position="65770.0,67400.0,4100.0" Name="SM_Prop_Sign_Hotel_5">
+		<Tag>Landmark</Tag>
+		<Tag>hotel</Tag>
+	</Actor>
+	<Actor Position="-33570.66,-5994.22,8870.0" Name="Door_Back2_5987">
+		<Tag>Landmark</Tag>
+		<Tag>cabin</Tag>
+	</Actor>
+	<Actor Position="64920.0,72390.0,3910.0" Name="Bp_SignText83_10992">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="63510.0,32880.0,3600.0" Name="Prop_Slide2">
+		<Tag>Landmark</Tag>
+		<Tag>playground</Tag>
+	</Actor>
+	<Actor Position="1293.121,93820.094,3940.0" Name="SM_Bld_Cover_60">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="1250.0,22600.0,3600.0" Name="Fence_A_Open_6042">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="1925.0,80745.0,3950.0" Name="SM_Prop_LargeSign_BowlingBall_7142">
+		<Tag>Landmark</Tag>
+		<Tag>sculpture</Tag>
+	</Actor>
+	<Actor Position="59570.0,-77810.0,4110.0" Name="BigBarn_BigBarn_6000">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="1000.0,23500.0,3600.0" Name="Hedge_Long_C_6074">
+		<Tag>Landmark</Tag>
+		<Tag>hedge</Tag>
+	</Actor>
+	<Actor Position="24380.0,-12980.0,3820.0" Name="Rock_C_6043">
+		<Tag>Landmark</Tag>
+		<Tag>rock</Tag>
+	</Actor>
+	<Actor Position="36950.0,66990.0,3600.0" Name="StreetSign_Scaled109_5582">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="72555.0,55400.0,3900.0" Name="Bp_SignText46_656">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="950.0,16580.0,3600.0" Name="Fence_A_Long120">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="44495.004,13929.998,4040.0" Name="SM_Prop_Billboard_Sign_21">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="950.0,14780.0,3600.0" Name="Fence_A_Long122">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="950.0,13880.0,3600.0" Name="Fence_A_Long123">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="950.0,19900.0,3600.0" Name="Fence_A_Long4">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="64550.0,57220.0,4020.0" Name="SM_Prop_LargeSign_Beer_01_6240">
+		<Tag>Landmark</Tag>
+		<Tag>pub</Tag>
+	</Actor>
+	<Actor Position="1825.735,13865.735,3600.0" Name="Fence_A_Long128">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="80850.0,60795.0,4090.0" Name="SM_Prop_Sign_Hotel_01_9033">
+		<Tag>Landmark</Tag>
+		<Tag>hotel</Tag>
+	</Actor>
+	<Actor Position="52140.0,-12950.0,3610.0" Name="StreetSign_Scaled101_86071">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="1200.0,42850.0,3600.0" Name="SM_Env_Grass_334">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="1200.0,43350.0,3600.0" Name="SM_Env_Grass_335">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="9382.938,31261.82,4490.0" Name="SM_Prop_LargeSign_Soda_6">
+		<Tag>Landmark</Tag>
+		<Tag>movies</Tag>
+	</Actor>
+	<Actor Position="9700.0,27750.0,4150.0" Name="SM_Prop_LargeSign_Soda_8">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="2788.262,29991.738,4250.0" Name="SM_Prop_LargeSign_Soda_9">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="52350.0,73230.0,3900.0" Name="SM_Bld_Shop_Cover_6899">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="17300.0,60100.0,3600.0" Name="SM_BuildingBright_6951">
+		<Tag>Landmark</Tag>
+		<Tag>antenna</Tag>
+	</Actor>
+	<Actor Position="77500.0,23600.0,3600.0" Name="SM_Bld_OfficeSquare_59">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="78999.992,23599.994,3600.0" Name="SM_Bld_OfficeSquare_58">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="-40100.0,-75400.0,5150.0" Name="BP_House_Var01_OnDayOnNight_24526">
+		<Tag>Landmark</Tag>
+		<Tag>cabin</Tag>
+	</Actor>
+	<Actor Position="17600.0,2600.0,3600.0" Name="Hedge_Short_E14_6115">
+		<Tag>Landmark</Tag>
+		<Tag>hedge</Tag>
+	</Actor>
+	<Actor Position="79000.0,28100.0,3600.0" Name="SM_Bld_OfficeSquare_53">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="77500.0,28100.0,3600.0" Name="SM_Bld_OfficeSquare_52">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="39860.0,94480.0,3600.0" Name="Plane12">
+		<Tag>Landmark</Tag>
+		<Tag>plaza</Tag>
+	</Actor>
+	<Actor Position="76000.0,26600.0,3600.0" Name="SM_Bld_OfficeSquare_56">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="46090.0,97320.0,4170.0" Name="SM_SignLibrary_7501">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="27638.68,95311.055,4020.624" Name="SM_Prop_LargeSign_Lollypop_01_5992">
+		<Tag>Landmark</Tag>
+		<Tag>candy_shop</Tag>
+	</Actor>
+	<Actor Position="31320.0,-50260.0,4140.0" Name="TriggerBox14_20" Extent="74687.117188,49167.132812,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Nature</Tag>
+	</Actor>
+	<Actor Position="62760.0,68990.0,3600.0" Name="StreetSign_Scaled45_92922">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="6040.003,26531.33,3910.0" Name="SM_Prop_LargeSign_Guitar_6514">
+		<Tag>Landmark</Tag>
+		<Tag>music</Tag>
+	</Actor>
+	<Actor Position="6745.0,100095.0,4180.0" Name="Bp_SignText54_920">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="22350.0,96250.0,3950.0" Name="SM_Bld_OfficeOld_Large_Roof_7540">
+		<Tag>Landmark</Tag>
+		<Tag>museum</Tag>
+	</Actor>
+	<Actor Position="1015.0,87345.0,3975.0" Name="Bp_SignText126_34268">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="41210.008,95760.0,3614.593" Name="SM_Prop_Hydrant_6029">
+		<Tag>Landmark</Tag>
+		<Tag>sculpture</Tag>
+	</Actor>
+	<Actor Position="41400.0,63350.0,3600.0" Name="SM_BuildingBrown_08_6095">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="950.0,21700.0,3600.0" Name="Fence_A_Long2_6045">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="8230.0,41580.0,3600.0" Name="StreetSign_Scaled61_34680">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="52600.0,87600.0,6100.0" Name="SM_Prop_Billboard_Roof_3">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="24850.0,72900.0,6950.0" Name="SM_Prop_Billboard_Roof_4">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="23434.311,56234.316,3900.0" Name="SM_Prop_Billboard_Roof_6">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="23434.312,56800.0,3900.0" Name="SM_Prop_Billboard_Roof_7">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="80830.0,75290.0,3970.0" Name="SM_Prop_Sign_Cafe_01_5940">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="46030.0,29075.0,3910.0" Name="SM_Bld_Shop_Cover_5937">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="10360.0,73090.0,3600.0" Name="StreetSign_Scaled28_58319">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="1128.772,33078.75,3950.0" Name="SM_Bld_OfficeOld_Large_Roof_55">
+		<Tag>Landmark</Tag>
+		<Tag>hospital</Tag>
+	</Actor>
+	<Actor Position="25130.0,47480.0,3605.0" Name="prop_pergola2_6949">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="67500.0,-75690.0,4870.0" Name="BP_Fence_272">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="63250.0,83430.0,3600.0" Name="StreetSign_Scaled42_86449">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="1772.766,76361.82,3972.837" Name="SM_Prop_Sign_Cafe_5">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="9850.0,52950.0,3600.0" Name="SquareOfficeBase20_7052">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="80860.0,78950.0,3920.0" Name="SM_Bld_Shop_Cover_6507">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="34129.996,1129.797,3600.0" Name="Fence_C_Full30">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="50010.0,64710.0,4010.0" Name="SM_Prop_LargeSign_Hotdog_01_6975">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="30360.0,1629.792,3600.0" Name="Fence_C_Full34">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="30359.996,1239.797,3600.0" Name="Fence_C_Full35">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="2980.0,44300.0,9250.0" Name="SM_RoofRadioTower_5">
+		<Tag>Landmark</Tag>
+		<Tag>antenna</Tag>
+	</Actor>
+	<Actor Position="2250.0,-87200.0,5100.0" Name="SM_Pitchfork_6055">
+		<Tag>Landmark</Tag>
+		<Tag>sculpture</Tag>
+	</Actor>
+	<Actor Position="-790.0,65355.0,3970.0" Name="Bp_SignText113_27713">
+		<Tag>Landmark</Tag>
+		<Tag>train_station</Tag>
+	</Actor>
+	<Actor Position="11350.0,85200.0,3600.0" Name="SM_OneWorldTradeCenter_01_7091">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="51245.0,96495.0,4165.0" Name="Bp_SignText66_2654">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="21329.998,16439.99,3600.0" Name="Fence_A_Long61_6218">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="75250.0,13140.0,3600.0" Name="StreetSign_Scaled75_153582">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="24350.0,-12970.0,4070.0" Name="Rock_A_6050">
+		<Tag>Landmark</Tag>
+		<Tag>rock</Tag>
+	</Actor>
+	<Actor Position="51800.0,87100.0,3600.0" Name="SM_Bld_Station_7270">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="30300.0,58350.0,3600.0" Name="SM_BuildingBright_6365">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="4500.0,100700.0,3600.0" Name="RoundOfficeBase7_6010">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="66105.0,81485.0,3940.0" Name="Bp_SignText69_5345">
+		<Tag>Landmark</Tag>
+		<Tag>bowling</Tag>
+	</Actor>
+	<Actor Position="21950.0,77830.0,3960.0" Name="SM_Bld_Shop_Cover_18">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="22450.0,77830.0,3960.0" Name="SM_Bld_Shop_Cover_19">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="26250.0,99050.0,3600.0" Name="StreetSign_Scaled33_68114">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="15970.004,94159.992,4070.0" Name="SM_Prop_LargeSign_Taco_8298">
+		<Tag>Landmark</Tag>
+		<Tag>taco</Tag>
+	</Actor>
+	<Actor Position="11100.0,73000.0,3600.0" Name="SM_Bld_OfficeOld_Large_6419">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="52360.0,94130.0,8070.0" Name="SM_RoofRadioTower_01_7505">
+		<Tag>Landmark</Tag>
+		<Tag>antenna</Tag>
+	</Actor>
+	<Actor Position="74300.016,57449.969,3910.0" Name="SM_Bld_Shop_Cover_10">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="28050.0,57750.0,3900.0" Name="SM_Prop_Sign_Attachment_6348">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="12200.0,-510.0,3600.0" Name="StreetSign_Scaled58_125087">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="9765.0,31505.0,3940.0" Name="Bp_SignText128_1223">
+		<Tag>Landmark</Tag>
+		<Tag>movies</Tag>
+	</Actor>
+	<Actor Position="55850.0,13660.0,3600.0" Name="StreetSign_Scaled77_157782">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="25240.0,75710.0,4460.0" Name="SM_Prop_LargeSign_Beer_6019">
+		<Tag>Landmark</Tag>
+		<Tag>pub</Tag>
+	</Actor>
+	<Actor Position="37575.0,99940.0,3885.0" Name="Bp_SignText61">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="41565.0,99970.0,3915.0" Name="Bp_SignText62">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="44227.059,24835.535,4130.0" Name="SM_Prop_LargeSign_Beer_7">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="10260.0,26690.0,4140.0" Name="SM_Prop_LargeSign_Beer_6">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="-919.998,58400.004,4130.0" Name="SM_Prop_LargeSign_Beer_9">
+		<Tag>Landmark</Tag>
+		<Tag>pub</Tag>
+	</Actor>
+	<Actor Position="44187.055,25025.529,4140.0" Name="SM_Prop_LargeSign_Beer_8">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="11200.0,52950.0,9700.0" Name="SM_ChinatownSign_01_7079">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="81110.0,75040.0,3970.0" Name="SM_Prop_Sign_Cafe_2">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="2600.0,39100.0,3950.0" Name="SM_Bld_OfficeOld_Large_Roof_52">
+		<Tag>Landmark</Tag>
+		<Tag>hospital</Tag>
+	</Actor>
+	<Actor Position="2600.0,37600.0,3950.0" Name="SM_Bld_OfficeOld_Large_Roof_53">
+		<Tag>Landmark</Tag>
+		<Tag>hospital</Tag>
+	</Actor>
+	<Actor Position="50200.0,87100.0,3600.0" Name="SM_Bld_Station_7275">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="1700.0,42850.0,3600.0" Name="SM_Env_Grass_7279">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="10159.99,79730.008,3890.0" Name="SM_Prop_LargeSign_Guitar_01_6859">
+		<Tag>Landmark</Tag>
+		<Tag>music</Tag>
+	</Actor>
+	<Actor Position="64640.0,56920.0,3900.0" Name="SM_Prop_Sign_Pub_01_6246">
+		<Tag>Landmark</Tag>
+		<Tag>pub</Tag>
+	</Actor>
+	<Actor Position="-880.0,58210.0,4140.0" Name="SM_Prop_LargeSign_Beer_10">
+		<Tag>Landmark</Tag>
+		<Tag>pub</Tag>
+	</Actor>
+	<Actor Position="-470.0,54200.0,3600.0" Name="StreetSign_Scaled6_13881">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="52170.0,60500.0,4400.0" Name="SM_Prop_LargeSign_Popcorn_01_6083">
+		<Tag>Landmark</Tag>
+		<Tag>movies</Tag>
+	</Actor>
+	<Actor Position="21330.008,15539.992,3600.0" Name="Fence_A_Long62_6219">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="26770.0,78830.0,3600.0" Name="StreetSign_Scaled19_40952">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="44274.996,13909.99,4010.0" Name="SM_Prop_LargeSign_Burger_8">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="1090.0,55360.0,4340.0" Name="SM_Prop_Sign_DeliPizza_01_7378">
+		<Tag>Landmark</Tag>
+		<Tag>deli</Tag>
+	</Actor>
+	<Actor Position="9650.002,27600.002,3950.0" Name="SM_Prop_LargeSign_Burger_6">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="2928.262,29831.738,4060.0" Name="SM_Prop_LargeSign_Burger_7">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="14795.162,48031.359,4060.0" Name="SM_Prop_LargeSign_Burger_5">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="81530.0,83590.0,3600.0" Name="StreetSign_Scaled52_109795">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="16850.66,77019.828,3607.023" Name="SM_Prop_HotdogStand_6206">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="58660.0,55660.0,4020.0" Name="SM_Prop_Sign_Cafe_6697">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="8429.999,60399.996,4040.0" Name="SM_Prop_Billboard_Sign_10">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="21458.639,90658.641,3980.0" Name="SM_Prop_Billboard_Sign_13">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="27646.553,95286.188,4108.488" Name="SM_Prop_LargeSign_Lollypop_2">
+		<Tag>Landmark</Tag>
+		<Tag>candy_shop</Tag>
+	</Actor>
+	<Actor Position="27646.545,95217.406,4193.73" Name="SM_Prop_LargeSign_Lollypop_3">
+		<Tag>Landmark</Tag>
+		<Tag>candy_shop</Tag>
+	</Actor>
+	<Actor Position="2468.262,29911.736,3980.0" Name="SM_Prop_Billboard_Sign_17">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="10350.0,68170.0,3600.0" Name="StreetSign_Scaled27_56318">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="4100.0,27550.0,4000.0" Name="SM_SignBank_6528">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="2050.0,76000.0,3900.0" Name="SM_Prop_LargeSign_Coffee_7094">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="6425.0,89900.0,4146.0" Name="SM_Prop_Sign_Hospital_3">
+		<Tag>Landmark</Tag>
+		<Tag>hospital</Tag>
+	</Actor>
+	<Actor Position="80630.0,65550.0,3810.0" Name="SM_Prop_Sign_Barber_4">
+		<Tag>Landmark</Tag>
+		<Tag>barber</Tag>
+	</Actor>
+	<Actor Position="1130.0,55400.0,3900.0" Name="SM_Bld_Shop_Cover_7369">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="61730.0,56710.0,3850.0" Name="SM_Prop_Sign_Barber_6">
+		<Tag>Landmark</Tag>
+		<Tag>barber</Tag>
+	</Actor>
+	<Actor Position="80630.0,65720.0,3810.0" Name="SM_Prop_Sign_Barber_3">
+		<Tag>Landmark</Tag>
+		<Tag>barber</Tag>
+	</Actor>
+	<Actor Position="1100.0,35400.0,4000.0" Name="SM_Prop_Sign_Hospital_4">
+		<Tag>Landmark</Tag>
+		<Tag>hospital</Tag>
+	</Actor>
+	<Actor Position="63760.0,74730.0,3600.0" Name="StreetSign_Scaled44_90975">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="44295.0,14129.997,4040.0" Name="SM_Prop_Billboard_Sign_20">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="1135.0,48985.0,4175.0" Name="Bp_SignText120_31368">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="52700.0,85500.0,3600.0" Name="SM_Bld_Station_03_7249">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="63785.0,32880.0,3600.0" Name="Prop_Slide_6980">
+		<Tag>Landmark</Tag>
+		<Tag>playground</Tag>
+	</Actor>
+	<Actor Position="-13165.0,160.0,3595.0" Name="Barn_Barn_5945">
+		<Tag>Landmark</Tag>
+		<Tag>barn</Tag>
+	</Actor>
+	<Actor Position="74050.0,36835.0,3575.0" Name="prop_pergola5_6974">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="29130.0,60940.0,3600.0" Name="SM_ConstructionSite_02_6233">
+		<Tag>Landmark</Tag>
+		<Tag>construction</Tag>
+	</Actor>
+	<Actor Position="15939.996,94060.0,3910.0" Name="SM_Bld_Shop_Cover_8295">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="37400.0,96800.0,3600.0" Name="SquareOfficeBase17">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="44210.289,22422.992,3900.0" Name="SM_Prop_Sign_Chinese_Noodles_727">
+		<Tag>Landmark</Tag>
+		<Tag>Noodles</Tag>
+	</Actor>
+	<Actor Position="36080.0,89860.0,3600.0" Name="StreetSign_Scaled18_39057">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="69800.0,68520.0,3600.0" Name="StreetSign_Scaled46_95015">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="47880.0,67170.0,3600.0" Name="StreetSign_BP2_6883">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="81046.977,74997.797,4450.0" Name="SM_Prop_Billboard_Sign_01_5997">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="1600.0,52550.0,3600.0" Name="UrbanPark2_7126">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="48470.0,53710.0,3600.0" Name="StreetSign_Scaled7_16188">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="81030.0,79130.0,3875.0" Name="Bp_SignText80">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="1150.0,86200.0,3610.0" Name="UrbanPark_7030">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="74460.0,57570.0,3875.0" Name="Bp_SignText95_16395">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="77870.0,-77580.0,4040.0" Name="BP_Fence5">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="24350.0,34300.0,3500.0" Name="SM_LandmarkFerrisWheel_01_7346">
+		<Tag>Landmark</Tag>
+		<Tag>ferris_wheel</Tag>
+	</Actor>
+	<Actor Position="46200.0,64250.0,3600.0" Name="RoundOfficeBase_5970">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="43200.0,25440.0,3600.0" Name="StreetSign_Scaled68_140255">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="38650.0,59050.0,7900.0" Name="SM_Prop_Billboard_Roof_6131">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="60070.0,60220.0,3930.0" Name="SM_Bld_Shop_Cover_6649">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="50380.0,97570.0,3586.311" Name="SM_Prop_HotdogStand_7488">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="-1050.0,-13865.0,4460.0" Name="Scrap_Metal_02_5988">
+		<Tag>Landmark</Tag>
+		<Tag>junkpile</Tag>
+	</Actor>
+	<Actor Position="6000.005,39040.0,4740.0" Name="SM_Prop_LargeSign_Pizza_6">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="15290.0,26550.0,4070.0" Name="SM_Prop_LargeSign_Pizza_7">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="44915.0,12175.0,4740.0" Name="SM_Prop_LargeSign_Pizza_8">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="-1150.005,100100.008,4740.0" Name="SM_Prop_LargeSign_Pizza_9">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="-950.0,58330.0,3865.0" Name="SM_Prop_Sign_Bar_5">
+		<Tag>Landmark</Tag>
+		<Tag>pub</Tag>
+	</Actor>
+	<Actor Position="44207.059,24905.531,3865.0" Name="SM_Prop_Sign_Bar_4">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="52050.0,56550.0,3950.0" Name="SM_Prop_LargeSign_Hotdog_6151">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="10249.999,26570.0,3870.0" Name="SM_Prop_Sign_Bar_3">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="9850.0,53730.0,3600.0" Name="StreetSign_Scaled3_7572">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="895.0,59070.0,3865.0" Name="Bp_SignText122_33009">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="24010.0,-33560.0,7835.0" Name="StreetSign_Scaled111_4380">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="3699.999,27150.0,4000.0" Name="SM_SignBank_12">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="4500.001,27150.0,4000.0" Name="SM_SignBank_13">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="8650.0,60420.0,4010.0" Name="SM_Prop_LargeSign_Burger_01_6673">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="14715.165,47571.355,3980.0" Name="SM_Prop_Billboard_Sign_15">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="14725.166,48461.359,3980.0" Name="SM_Prop_Billboard_Sign_14">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="22160.0,25970.0,3600.0" Name="StreetSign_Scaled83_42218">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="34750.539,95334.461,4055.0" Name="SM_Prop_Sign_Police_11">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="34750.539,92544.461,4055.0" Name="SM_Prop_Sign_Police_10">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="44100.0,9100.0,4000.0" Name="SM_Prop_Sign_Police_13">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="25300.0,75600.0,3900.0" Name="SM_Prop_Sign_Attachment_6011">
+		<Tag>Landmark</Tag>
+		<Tag>pub</Tag>
+	</Actor>
+	<Actor Position="6580.0,9480.0,3600.0" Name="StreetSign_Scaled92_65811">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="54945.0,73515.0,3860.0" Name="Bp_SignText86_12555">
+		<Tag>Landmark</Tag>
+		<Tag>taco</Tag>
+	</Actor>
+	<Actor Position="950.0,15380.0,3600.0" Name="Fence_A_Long119">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="950.0,18080.0,3600.0" Name="Fence_A_Long116">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="9749.997,28639.998,4000.0" Name="SM_Prop_LargeSign_Taco_10">
+		<Tag>Landmark</Tag>
+		<Tag>taco</Tag>
+	</Actor>
+	<Actor Position="11590.0,35995.0,4050.0" Name="Bp_SignText45_1568">
+		<Tag>Landmark</Tag>
+		<Tag>groceries</Tag>
+	</Actor>
+	<Actor Position="16950.0,32690.0,3600.0" Name="StreetSign_Scaled84_45479">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="74750.0,83430.0,3600.0" Name="StreetSign_Scaled40_81889">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="32690.0,91790.0,4185.0" Name="Bp_SignText51">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="11100.0,73750.0,4200.0" Name="SM_SignLibrary_01_7343">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="8220.0,24950.0,3600.0" Name="StreetSign_Scaled81_38108">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="21378.643,90198.641,4060.0" Name="SM_Prop_LargeSign_Burger_7606">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="8650.0,88150.0,8800.0" Name="SM_RoofRadioTower_7082">
+		<Tag>Landmark</Tag>
+		<Tag>antenna</Tag>
+	</Actor>
+	<Actor Position="70540.0,75610.0,3586.636" Name="SM_Prop_HotdogStand_01_6488">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="17350.0,83200.0,3600.0" Name="RoundOfficeBase5">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="44080.289,22402.992,4050.0" Name="SM_Prop_LargeSign_Noodles_729">
+		<Tag>Landmark</Tag>
+		<Tag>Noodles</Tag>
+	</Actor>
+	<Actor Position="950.0,20800.0,3600.0" Name="Fence_A_Long3">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="30550.0,56350.0,3600.0" Name="RoundOfficeBase2">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="3405.0,89900.0,4146.0" Name="SM_Prop_Sign_Hospital_7337">
+		<Tag>Landmark</Tag>
+		<Tag>hospital</Tag>
+	</Actor>
+	<Actor Position="25197.457,75360.0,4706.924" Name="SM_Prop_LargeSign_Bottle_01_6022">
+		<Tag>Landmark</Tag>
+		<Tag>pub</Tag>
+	</Actor>
+	<Actor Position="4100.0,26750.0,4000.0" Name="SM_SignBank_6525">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="24390.0,-12970.0,3930.0" Name="Rock_B2_6046">
+		<Tag>Landmark</Tag>
+		<Tag>rock</Tag>
+	</Actor>
+	<Actor Position="21329.986,20940.002,3600.0" Name="Fence_A_Long48">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="21329.998,20039.99,3600.0" Name="Fence_A_Long49">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="80830.0,70220.0,3810.0" Name="SM_Prop_Sign_Pizza_2">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="47250.0,92400.0,4150.0" Name="SM_SignBank_7">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="38600.0,56950.0,4200.0" Name="SM_SignBank_4">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="39400.0,56200.0,4200.0" Name="SM_SignBank_5">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="54800.0,59670.0,3900.0" Name="SM_Prop_Sign_Pizza_7">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="28450.0,57220.0,3925.0" Name="SM_Prop_Sign_Pizza_4">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="30200.0,97400.0,3865.0" Name="SM_Prop_Sign_Pizza_5">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="26900.0,67130.0,3600.0" Name="StreetSign_BP3">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="57820.0,60310.0,3870.0" Name="SM_Prop_Sign_Bar_6674">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="6250.0,39570.0,3925.0" Name="SM_Prop_Sign_Pizza_8">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="14850.001,26489.998,3900.0" Name="SM_Prop_Sign_Pizza_9">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="44750.0,92400.0,4150.0" Name="SM_SignBank_8">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="26920.0,89730.0,3600.0" Name="StreetSign_BP4">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="64700.0,55920.0,4500.0" Name="SM_Prop_Billboard_Sign_06_6232">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="64990.0,55689.996,3930.0" Name="SM_Prop_Sign_Attachment_10">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="64682.898,55894.5,3947.696" Name="SM_Prop_Sign_Attachment_11">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="10500.001,60200.004,3586.707" Name="SM_Prop_HotdogStand_7022">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="4650.0,87650.0,3600.0" Name="SM_BuildingBrown_04_7088">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="-525.0,91150.0,3600.0" Name="StreetSign_Scaled29_60520">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="54870.0,83590.0,3600.0" Name="StreetSign_Scaled43_88540">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="5150.0,35800.0,3600.0" Name="SquareOfficeBase25_6385">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="21291.553,57695.609,3600.0" Name="SM_Bld_OfficeOld_Small_Base_6909">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="66215.0,-79490.0,4645.0" Name="WaterTower_WaterTower_6019">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="81180.008,82090.016,3586.582" Name="SM_Prop_HotdogStand_6828">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="62260.0,32980.0,3600.0" Name="Prop_Swing2">
+		<Tag>Landmark</Tag>
+		<Tag>playground</Tag>
+	</Actor>
+	<Actor Position="68890.0,70020.0,3586.311" Name="SM_Prop_HotdogStand_8293">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="71535.0,52565.0,3600.0" Name="SM_BasketballCourt_6937">
+		<Tag>Landmark</Tag>
+		<Tag>basketball</Tag>
+	</Actor>
+	<Actor Position="29620.0,91790.0,4185.0" Name="Bp_SignText50_4384">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="9200.0,75200.008,3586.745" Name="SM_Prop_HotdogStand_6637">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="49759.465,87104.477,4055.0" Name="SM_Prop_Sign_Police_01_7288">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="81520.0,650.0,3600.0" Name="StreetSign_Scaled66_135855">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="5150.0,34300.0,3600.0" Name="SquareOfficeBase26">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="5150.0,32800.0,3600.0" Name="SquareOfficeBase27">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="81080.0,71020.0,3960.0" Name="SM_Bld_Cover_2">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="8350.0,52950.0,3600.0" Name="SquareOfficeBase21">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="13000.0,70650.0,3600.0" Name="SM_BuildingBright_6572">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="37409.996,1379.797,3600.0" Name="Fence_C_Full25">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="37410.0,1769.792,3600.0" Name="Fence_C_Full24">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="51200.0,56400.0,3950.0" Name="SM_Prop_LargeSign_Burger_6154">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="22550.0,71100.0,3600.0" Name="SM_BuildingBright_6575">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="83475.0,55685.0,3895.0" Name="Bp_SignText74">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="5750.004,26711.33,3930.0" Name="SM_Bld_Shop_Cover_6512">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="620.0,26140.0,3600.0" Name="StreetSign_Scaled54_115853">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="39500.0,57000.0,9250.0" Name="SM_RoofRadioTower_6118">
+		<Tag>Landmark</Tag>
+		<Tag>antenna</Tag>
+	</Actor>
+	<Actor Position="20830.0,92540.0,4410.0" Name="SM_SignMuseum_2">
+		<Tag>Landmark</Tag>
+		<Tag>museum</Tag>
+	</Actor>
+	<Actor Position="42720.0,47000.0,2610.0" Name="SM_Bridge_01_7312">
+		<Tag>Landmark</Tag>
+		<Tag>bridge</Tag>
+	</Actor>
+	<Actor Position="30190.0,97310.0,4310.0" Name="SM_Prop_LargeSign_Pizza_6264">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="27650.0,93300.0,3600.0" Name="SM_Bld_OfficeOld_Large_Base_33">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="29150.0,93300.0,3600.0" Name="SM_Bld_OfficeOld_Large_Base_32">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="27650.0,94800.0,3600.0" Name="SM_Bld_OfficeOld_Large_Base_36">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="52100.0,57500.0,4000.0" Name="SM_Prop_LargeSign_Taco_6">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="16410.0,-510.0,3600.0" Name="StreetSign_Scaled60_126657">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="55590.0,56450.0,4130.0" Name="SM_Prop_LargeSign_Taco_8">
+		<Tag>Landmark</Tag>
+		<Tag>taco</Tag>
+	</Actor>
+	<Actor Position="9749.997,28639.998,3900.0" Name="SM_Prop_LargeSign_Taco_9">
+		<Tag>Landmark</Tag>
+		<Tag>taco</Tag>
+	</Actor>
+	<Actor Position="43825.0,-18770.0,3575.0" Name="Well_Well_5997">
+		<Tag>Landmark</Tag>
+		<Tag>well</Tag>
+	</Actor>
+	<Actor Position="73860.0,1780.002,3600.0" Name="Fence_A_Long221">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="14635.166,47891.359,4250.0" Name="SM_Prop_LargeSign_Soda_5">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="16430.0,9510.0,3600.0" Name="StreetSign_Scaled90_62491">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="42210.0,30340.0,3600.0" Name="StreetSign_Scaled69_141950">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="80640.0,56975.0,3885.0" Name="Bp_SignText73_7333">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="81500.0,97960.0,3600.0" Name="StreetSign_Scaled38_77329">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="21448.637,89768.641,3980.0" Name="SM_Prop_Billboard_Sign_7597">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="31610.0,97340.0,3970.0" Name="SM_SignBank_6257">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="81060.0,70500.0,3800.0" Name="SM_Prop_Sign_Attachment_01_6227">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="44230.0,28970.0,4340.0" Name="SM_Prop_Sign_DeliPizza_857">
+		<Tag>Landmark</Tag>
+		<Tag>deli</Tag>
+	</Actor>
+	<Actor Position="81040.0,67990.0,3585.311" Name="SM_Prop_HotdogStand_8967">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="71180.0,70230.0,4130.0" Name="SM_Prop_LargeSign_Icecream_01_6602">
+		<Tag>Landmark</Tag>
+		<Tag>icecream</Tag>
+	</Actor>
+	<Actor Position="49970.0,29740.0,3600.0" Name="StreetSign_Scaled70_143791">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="-510.0,78860.0,3600.0" Name="StreetSign_Scaled22_46991">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="34300.0,95350.0,3600.0" Name="SM_Bld_Station_6309">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="54920.0,97980.0,3600.0" Name="StreetSign_Scaled37_75526">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="31130.0,-14250.0,3600.0" Name="StreetSign_Scaled104">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="20100.0,-8620.0,3600.0" Name="StreetSign_Scaled105">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="20100.0,-8620.0,3600.0" Name="StreetSign_Scaled106">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="21340.0,-450.0,3600.0" Name="StreetSign_Scaled107">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="75610.0,-520.0,3600.0" Name="StreetSign_Scaled100">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="52140.0,-12950.0,3610.0" Name="StreetSign_Scaled102">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="38480.0,78420.0,3630.0" Name="SM_Prop_LargeSign_Hotdog_5937">
+		<Tag>Landmark</Tag>
+		<Tag>sculpture</Tag>
+	</Actor>
+	<Actor Position="12200.0,-510.0,3600.0" Name="StreetSign_Scaled108">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="1400.0,24350.0,3600.0" Name="Hedge_Long_B_6084">
+		<Tag>Landmark</Tag>
+		<Tag>hedge</Tag>
+	</Actor>
+	<Actor Position="34130.0,1519.792,3600.0" Name="Fence_C_Full29">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="16940.0,41110.0,3600.0" Name="StreetSign_Scaled85_47228">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="52700.0,84600.0,3600.0" Name="SM_Bld_Station_7246">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="46000.0,91700.0,4150.0" Name="SM_SignBank_8642">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="75610.0,-520.0,3600.0" Name="StreetSign_Scaled65_133836">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="18695.0,-73455.0,3600.0" Name="TriggerBox16_30" Extent="33112.629,24368.043,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Lake</Tag>
+	</Actor>
+	<Actor Position="11646.874,39676.883,3900.0" Name="SM_Bld_OfficeSquare_Roof_5979">
+		<Tag>Landmark</Tag>
+		<Tag>groceries</Tag>
+	</Actor>
+	<Actor Position="49760.0,7320.0,3600.0" Name="StreetSign_Scaled86_51839">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="50200.0,86300.0,3600.0" Name="SM_Bld_Station_10">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="20235.0,91160.0,3600.0" Name="StreetSign_Scaled32_66023">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="18000.0,66000.0,3600.0" Name="SM_Bld_CityHall_01_6479">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="22650.0,8920.0,3600.0" Name="StreetSign_Scaled89_60542">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="1772.753,75555.234,3972.837" Name="SM_Prop_Sign_Cafe_7">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="14940.781,44104.906,4470.0" Name="SM_Prop_Sign_FireDepartment_3">
+		<Tag>Landmark</Tag>
+		<Tag>fire</Tag>
+	</Actor>
+	<Actor Position="57810.0,60190.0,4140.0" Name="SM_Prop_LargeSign_Beer_6679">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="13440.782,42554.906,4470.0" Name="SM_Prop_Sign_FireDepartment_2">
+		<Tag>Landmark</Tag>
+		<Tag>fire</Tag>
+	</Actor>
+	<Actor Position="49290.0,-470.0,3600.0" Name="StreetSign_Scaled62">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="51635.0,56530.0,4560.0" Name="Bp_SignText99_18298">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="11500.0,26500.0,3950.0" Name="SM_Prop_LargeSign_Hotdog_6245">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="68210.0,55510.0,4050.0" Name="SM_Prop_LargeSign_Noodles_01_6163">
+		<Tag>Landmark</Tag>
+		<Tag>Noodles</Tag>
+	</Actor>
+	<Actor Position="57430.0,-82860.0,4190.0" Name="Barn_Barn2_6006">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="74230.0,22210.0,3600.0" Name="StreetSign_Scaled74_151887">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="23750.0,97070.0,4410.0" Name="SM_SignMuseum_01_7579">
+		<Tag>Landmark</Tag>
+		<Tag>museum</Tag>
+	</Actor>
+	<Actor Position="63750.0,61575.0,3600.0" Name="StreetSign_Scaled12_26921">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="75840.0,69460.0,3600.0" Name="StreetSign_Scaled47_97162">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="55590.0,56450.0,3920.0" Name="SM_Prop_LargeSign_Taco_6716">
+		<Tag>Landmark</Tag>
+		<Tag>taco</Tag>
+	</Actor>
+	<Actor Position="20200.0,61900.0,3600.0" Name="SM_BuildingBright_6959">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="29080.0,2280.0,3880.0" Name="Bp_SignText5">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="5205.0,77795.0,4180.0" Name="Bp_SignText111_26115">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="-500.0,61580.0,3600.0" Name="StreetSign_Scaled25_51794">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="3160.0,1660.0,3840.0" Name="Bp_SignText3">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="61660.0,1320.0,3880.0" Name="Bp_SignText8">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="1115.0,31310.0,3950.0" Name="Bp_SignText118">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="19730.0,78380.0,3600.0" Name="StreetSign_Scaled20_42557">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="1792.754,27768.693,3900.0" Name="SM_Prop_Billboard_Roof_16">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="2192.755,27368.691,3900.0" Name="SM_Prop_Billboard_Roof_15">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="22300.0,-13400.0,3600.0" Name="StreetSign_Scaled98_81109">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="61710.0,32980.0,3600.0" Name="Prop_Swing_6983">
+		<Tag>Landmark</Tag>
+		<Tag>playground</Tag>
+	</Actor>
+	<Actor Position="24350.0,-12960.0,4180.0" Name="Rock_D_6054">
+		<Tag>Landmark</Tag>
+		<Tag>rock</Tag>
+	</Actor>
+	<Actor Position="39400.0,56200.0,7000.0" Name="SM_SignBank_3">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="64240.0,81320.0,3586.311" Name="SM_Prop_HotdogStand_8241">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="49600.0,56500.0,4150.0" Name="SM_Prop_LargeSign_Donut_6163">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="50045.0,69425.0,3890.0" Name="Bp_SignText89_14337">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="42680.0,54690.0,3600.0" Name="StreetSign_Scaled5_12168">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="4100.0,27150.0,3600.0" Name="SM_Bld_Station_6522">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="63260.0,14995.0,3600.0" Name="TriggerBox13_17" Extent="20678.828125,16031.762695,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Suburbs</Tag>
+	</Actor>
+	<Actor Position="23999.998,56234.316,3900.0" Name="SM_Prop_Billboard_Roof_6889">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="-510.0,41050.0,3600.0" Name="StreetSign_Scaled53_112878">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="20800.0,84525.0,4255.0" Name="Bp_SignText110_24754">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="17680.0,96190.0,3600.0" Name="SM_BasketballCourt_01_8434">
+		<Tag>Landmark</Tag>
+		<Tag>basketball</Tag>
+	</Actor>
+	<Actor Position="21329.986,17340.002,3600.0" Name="Fence_A_Long60_6217">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="52100.0,57500.0,3900.0" Name="SM_Prop_LargeSign_Taco_6147">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="23750.0,96000.0,3600.0" Name="SM_Bld_CityHall_7525">
+		<Tag>Landmark</Tag>
+		<Tag>museum</Tag>
+	</Actor>
+	<Actor Position="26010.0,96880.0,3600.0" Name="TriggerBox6_17" Extent="29198.160156,5690.848633,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Southtown</Tag>
+	</Actor>
+	<Actor Position="665.0,89765.0,3600.0" Name="TriggerBox11_11" Extent="3466.739,1389.961,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Downtown</Tag>
+	</Actor>
+	<Actor Position="66155.078,72566.227,3600.0" Name="TriggerBox2_5" Extent="18150.016,10892.523,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>East Side</Tag>
+	</Actor>
+	<Actor Position="52720.0,97540.0,3600.0" Name="SM_AmericanFlag_01_7502">
+		<Tag>Landmark</Tag>
+		<Tag>flagpole</Tag>
+	</Actor>
+	<Actor Position="21330.01,14639.992,3600.0" Name="Fence_A_Long63_6220">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="66540.0,13670.0,3600.0" Name="StreetSign_Scaled76_155817">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="64920.0,72950.0,3910.0" Name="Bp_SignText84">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="51050.0,56450.0,4150.0" Name="SM_Prop_LargeSign_Soda_6157">
+		<Tag>Landmark</Tag>
+		<Tag>Food Court</Tag>
+	</Actor>
+	<Actor Position="14980.0,28730.0,3910.0" Name="SM_Bld_Shop_Cover_38">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="10260.001,26640.002,3880.0" Name="SM_Bld_Shop_Cover_39">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="1100.0,36100.0,3600.0" Name="SM_Bld_OfficeOld_Large_Base_41">
+		<Tag>Landmark</Tag>
+		<Tag>hospital</Tag>
+	</Actor>
+	<Actor Position="44790.0,94650.0,4190.0" Name="Bp_SignText52_5752">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="66879.0,81503.0,3900.0" Name="SM_Bld_Shop_Cover_9">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="-2500.0,65380.0,3600.0" Name="SM_Bld_OfficeOld_Large_Base_47">
+		<Tag>Landmark</Tag>
+		<Tag>train_station</Tag>
+	</Actor>
+	<Actor Position="72759.984,81809.992,3920.0" Name="SM_Bld_Shop_Cover_5">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="82670.0,22170.0,3600.0" Name="StreetSign_Scaled73_149616">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="61730.0,57180.0,3850.0" Name="SM_Prop_Sign_Barber_6690">
+		<Tag>Landmark</Tag>
+		<Tag>barber</Tag>
+	</Actor>
+	<Actor Position="-4250.0,78500.0,3600.0" Name="SM_BuildingBright_6743">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="64640.0,57500.0,3900.0" Name="SM_Prop_Sign_Pub_2">
+		<Tag>Landmark</Tag>
+		<Tag>pub</Tag>
+	</Actor>
+	<Actor Position="69830.0,83430.0,3600.0" Name="StreetSign_Scaled41_84250">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="47780.0,19275.0,3910.0" Name="Bp_SignText42">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="47780.0,24765.0,3910.0" Name="Bp_SignText43">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="45845.0,29250.0,3865.0" Name="Bp_SignText40">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="5770.0,29770.0,4240.0" Name="SM_Prop_LargeSign_Milkshake_4">
+		<Tag>Landmark</Tag>
+		<Tag>icecream</Tag>
+	</Actor>
+	<Actor Position="47780.0,27285.0,3910.0" Name="Bp_SignText44">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="-500.0,26300.0,3600.0" Name="StreetSign_Scaled96_75809">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="74110.0,29720.0,3600.0" Name="StreetSign_Scaled71_145686">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="38600.0,56950.0,7000.0" Name="SM_SignBank_02_6124">
+		<Tag>Landmark</Tag>
+		<Tag>bank</Tag>
+	</Actor>
+	<Actor Position="5577.5,29770.0,4240.0" Name="SM_Prop_LargeSign_Icecream_4">
+		<Tag>Landmark</Tag>
+		<Tag>icecream</Tag>
+	</Actor>
+	<Actor Position="59780.0,60400.0,3910.0" Name="SM_Prop_LargeSign_Guitar_6682">
+		<Tag>Landmark</Tag>
+		<Tag>music</Tag>
+	</Actor>
+	<Actor Position="63280.0,2010.0,3600.0" Name="WallBrick_A_Short_Long20">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="66520.0,-510.0,3600.0" Name="StreetSign_Scaled64_132339">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="21330.01,18239.992,3600.0" Name="Fence_A_Long51">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="21330.008,19139.992,3600.0" Name="Fence_A_Long50">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="72060.0,880.001,3600.0" Name="Fence_A_Long218">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="72960.0,880.0,3600.0" Name="Fence_A_Long219">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="70260.0,880.001,3600.0" Name="Fence_A_Long216">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="71160.0,880.0,3600.0" Name="Fence_A_Long217">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="68460.0,880.001,3600.0" Name="Fence_A_Long214">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="69360.0,880.0,3600.0" Name="Fence_A_Long215">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="67560.0,880.0,3600.0" Name="Fence_A_Long213">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="53050.0,94600.0,8150.0" Name="SM_Prop_Billboard_01_7446">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="-13268.675,2071.982,3595.0" Name="Silo_Silo_5940">
+		<Tag>Landmark</Tag>
+		<Tag>barn</Tag>
+	</Actor>
+	<Actor Position="1850.0,39950.0,4000.0" Name="SM_Prop_Sign_Hospital_01_6538">
+		<Tag>Landmark</Tag>
+		<Tag>hospital</Tag>
+	</Actor>
+	<Actor Position="22985.0,77700.0,4140.0" Name="Bp_SignText108_23657">
+		<Tag>Landmark</Tag>
+		<Tag>hotel</Tag>
+	</Actor>
+	<Actor Position="1800.0,42950.0,3600.0" Name="SM_Env_WaterEdge_Rock_01_7288">
+		<Tag>Landmark</Tag>
+		<Tag>rock</Tag>
+	</Actor>
+	<Actor Position="42220.0,7390.0,3600.0" Name="StreetSign_Scaled67_138020">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="50989.992,84123.93,4055.0" Name="SM_Prop_Sign_Police_3">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="49759.465,85384.477,4055.0" Name="SM_Prop_Sign_Police_2">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="53190.539,84594.461,4055.0" Name="SM_Prop_Sign_Police_5">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="7160.0,79815.0,3785.0" Name="SM_Prop_ATM_7134">
+		<Tag>Landmark</Tag>
+		<Tag>atm</Tag>
+	</Actor>
+	<Actor Position="21709.994,55724.988,4055.0" Name="SM_Prop_Sign_Police_7">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="53190.539,87104.461,4055.0" Name="SM_Prop_Sign_Police_6">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="34289.992,92063.93,4055.0" Name="SM_Prop_Sign_Police_9">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="19909.992,55724.992,4055.0" Name="SM_Prop_Sign_Police_8">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="58160.0,55600.0,3970.0" Name="SM_Prop_LargeSign_Donut_6703">
+		<Tag>Landmark</Tag>
+		<Tag>cafe</Tag>
+	</Actor>
+	<Actor Position="79940.0,57555.0,3600.0" Name="TriggerBox4_11" Extent="4377.742,4100.563,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>East Side</Tag>
+	</Actor>
+	<Actor Position="19700.0,77100.0,7900.0" Name="SM_Bld_Spire_01_6051">
+		<Tag>Landmark</Tag>
+		<Tag>antenna</Tag>
+	</Actor>
+	<Actor Position="2100.0,100810.0,4020.0" Name="Bp_SignText53_6864">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="19710.0,99090.0,3600.0" Name="StreetSign_Scaled31_64326">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="21538.641,90338.641,4250.0" Name="SM_Prop_LargeSign_Soda_01_7609">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="76000.0,28100.0,3600.0" Name="SquareOfficeBase30_7244">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="54790.0,60150.0,4070.0" Name="SM_Prop_LargeSign_Pizza_6671">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="26270.0,53710.0,3600.0" Name="StreetSign_Scaled_2648">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="61880.0,36685.0,3485.0" Name="prop_pergola6_6977">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="63170.0,53710.0,3600.0" Name="StreetSign_Scaled9_20948">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="82705.0,68755.0,3600.0" Name="StreetSign_Scaled48_99343">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="-950.0,48425.0,4180.0" Name="Bp_SignText115_29605">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="-1479.998,90840.0,3600.0" Name="SquareOfficeBase35">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="-1480.005,89340.0,3600.0" Name="SquareOfficeBase34">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="-1479.998,93840.0,3600.0" Name="SquareOfficeBase37">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="-1480.005,92340.0,3600.0" Name="SquareOfficeBase36">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="80500.0,23600.01,3600.0" Name="SquareOfficeBase31">
+		<Tag>Landmark</Tag>
+		<Tag>library</Tag>
+	</Actor>
+	<Actor Position="8810.0,52950.0,4005.0" Name="Bp_SignText102_20815">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="15465.0,72605.0,3600.0" Name="TriggerBox9_5" Extent="11333.751,18560.227,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Downtown</Tag>
+	</Actor>
+	<Actor Position="52700.0,87100.0,3600.0" Name="SM_Bld_Station_02_7267">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="17670.0,93170.0,4240.0" Name="SM_Prop_LargeSign_Milkshake_8450">
+		<Tag>Landmark</Tag>
+		<Tag>icecream</Tag>
+	</Actor>
+	<Actor Position="9865.0,79785.0,3870.0" Name="Bp_SignText107_23071">
+		<Tag>Landmark</Tag>
+		<Tag>music</Tag>
+	</Actor>
+	<Actor Position="26900.0,67130.0,3600.0" Name="StreetSign_Scaled94">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="18560.0,65990.0,4960.0" Name="SM_BuildingBright_6482">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="77140.0,65710.0,3900.0" Name="Bp_SignText96_16844">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="72420.0,-86160.0,3820.0" Name="BP_Fence8">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="75380.0,53710.0,3600.0" Name="StreetSign_Scaled10_22609">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="33045.0,99905.0,3935.0" Name="SM_Bld_Shop_Cover_5941">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="17985.0,71835.0,3600.0" Name="SM_LandmarkConstructionCrane_01_7077">
+		<Tag>Landmark</Tag>
+		<Tag>construction</Tag>
+	</Actor>
+	<Actor Position="6960.0,27690.0,4020.0" Name="SM_Prop_SmartPhone_6515">
+		<Tag>Landmark</Tag>
+		<Tag>electronics</Tag>
+	</Actor>
+	<Actor Position="28700.0,57750.0,4740.0" Name="SM_Prop_LargeSign_Pizza_6359">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="72150.0,-76050.0,4600.0" Name="BP_Fence3">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="69850.0,-75660.0,4800.0" Name="BP_Fence2">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="55230.0,60210.0,3900.0" Name="SM_Prop_Sign_Pizza_6667">
+		<Tag>Landmark</Tag>
+		<Tag>pizza</Tag>
+	</Actor>
+	<Actor Position="44270.0,24130.0,3900.0" Name="Bp_SignText31">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="76140.0,-85370.0,3600.0" Name="BP_Fence7">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="77520.0,-82240.0,3830.0" Name="BP_Fence6">
+		<Tag>Landmark</Tag>
+		<Tag>farm</Tag>
+	</Actor>
+	<Actor Position="55640.0,56420.0,3900.0" Name="SM_Bld_Shop_Cover_6664">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="55860.0,-520.0,3600.0" Name="StreetSign_Scaled63_130302">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="25085.096,86400.781,4470.0" Name="SM_Prop_Sign_FireDepartment_01_7480">
+		<Tag>Landmark</Tag>
+		<Tag>fire</Tag>
+	</Actor>
+	<Actor Position="11500.0,26500.0,3950.0" Name="SM_Prop_LargeSign_Hotdog_5">
+		<Tag>Landmark</Tag>
+		<Tag>Hotdog Stand</Tag>
+	</Actor>
+	<Actor Position="82660.0,30380.0,3600.0" Name="StreetSign_Scaled72_147921">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="47970.0,61590.0,3600.0" Name="StreetSign_Scaled14_31555">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="8629.999,60199.996,4040.0" Name="SM_Prop_Billboard_Sign_6351">
+		<Tag>Landmark</Tag>
+		<Tag>burgers</Tag>
+	</Actor>
+	<Actor Position="6980.0,27230.0,3850.0" Name="SM_Prop_Sign_Barber_6516">
+		<Tag>Landmark</Tag>
+		<Tag>barber</Tag>
+	</Actor>
+	<Actor Position="9830.0,79320.0,3600.0" Name="StreetSign_Scaled21_44990">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="42720.0,38350.0,2610.0" Name="SM_Bridge_7323">
+		<Tag>Landmark</Tag>
+		<Tag>bridge</Tag>
+	</Actor>
+	<Actor Position="73860.0,880.0,3600.0" Name="Fence_A_Long220">
+		<Tag>Landmark</Tag>
+		<Tag>fence</Tag>
+	</Actor>
+	<Actor Position="34300.0,94450.0,3600.0" Name="SM_Bld_Station_6314">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="37700.0,77800.0,3400.0" Name="Lake">
+		<Tag>Landmark</Tag>
+		<Tag>Lake</Tag>
+	</Actor>
+	<Actor Position="-1010.0,-14180.0,4240.0" Name="SM_ScoutCarBody_5971">
+		<Tag>Landmark</Tag>
+		<Tag>junkpile</Tag>
+	</Actor>
+	<Actor Position="41970.0,-510.0,3600.0" Name="StreetSign_Scaled110">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="53360.0,53710.0,3600.0" Name="StreetSign_Scaled8_18495">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="630.0,670.0,3600.0" Name="StreetSign_Scaled56_120599">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="47780.0,14575.0,3890.0" Name="Bp_SignText41">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="51800.0,84600.0,3600.0" Name="SM_Bld_Station_7255">
+		<Tag>Landmark</Tag>
+		<Tag>police</Tag>
+	</Actor>
+	<Actor Position="33900.0,65315.0,4185.0" Name="Bp_SignText101_20208">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="3650.0,35800.0,3600.0" Name="SquareOfficeBase22_6382">
+		<Tag>Landmark</Tag>
+		<Tag>building</Tag>
+	</Actor>
+	<Actor Position="24000.0,56800.0,3900.0" Name="SM_Prop_Billboard_Sign_7">
+		<Tag>Landmark</Tag>
+		<Tag>billboard</Tag>
+	</Actor>
+	<Actor Position="65916.0,81503.0,3900.0" Name="SM_Bld_Shop_Cover_8040">
+		<Tag>Landmark</Tag>
+		<Tag>awning</Tag>
+	</Actor>
+	<Actor Position="26920.0,89730.0,3600.0" Name="StreetSign_Scaled93">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="3270.0,60510.0,4140.0" Name="SM_Prop_LargeSign_Beer_7366">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="47880.0,67170.0,3600.0" Name="StreetSign_Scaled95">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="3080.0,60470.0,4130.0" Name="SM_Prop_LargeSign_Beer_7363">
+		<Tag>Landmark</Tag>
+		<Tag>bar</Tag>
+	</Actor>
+	<Actor Position="61985.0,57535.0,3600.0" Name="TriggerBox5_14" Extent="13582.766,4113.496,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Rover South</Tag>
+	</Actor>
+	<Actor Position="44210.0,18625.0,3885.0" Name="Bp_SignText30">
+		<Tag>Landmark</Tag>
+		<Tag>address</Tag>
+	</Actor>
+	<Actor Position="7710.0,32890.0,3600.0" Name="StreetSign_Scaled80_36375">
+		<Tag>Landmark</Tag>
+		<Tag>Street Sign</Tag>
+	</Actor>
+	<Actor Position="21120.0,12055.0,3590.0" Name="TriggerBox12_14" Extent="21675.736328,12942.44,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Suburbs</Tag>
+	</Actor>
+	<Actor Position="54925.0,83715.0,3600.0" Name="Landscape_1">
+		<Tag>Landmark</Tag>
+		<Tag>park</Tag>
+	</Actor>
+	<Actor Position="65440.0,67200.0,3940.0" Name="Bp_SignText91_15217">
+		<Tag>Landmark</Tag>
+		<Tag>hotel</Tag>
+	</Actor>
+	<Actor Position="37350.0,60375.0,3600.0" Name="TriggerBox17" Extent="11106.34668,6323.935059,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Downtown</Tag>
+	</Actor>
+	<Actor Position="29700.0,39795.0,3600.0" Name="TriggerBox18" Extent="12853.180664,14296.004883,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Outdoor</Tag>
+	</Actor>
+	<Actor Position="68470.0,42250.0,3600.0" Name="TriggerBox19" Extent="26028.845703,11178.887695,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Outdoor</Tag>
+	</Actor>
+	<Actor Position="37405.0,78405.0,3600.0" Name="TriggerBox20" Extent="10595.744141,11659.088867,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Outdoor</Tag>
+	</Actor>
+	<Actor Position="69665.0,91395.0,3600.0" Name="TriggerBox21" Extent="14437.826172,7948.476562,0">
+		<Tag>Neighborhood</Tag>
+		<Tag>Outdoor</Tag>
+	</Actor>
+</Tags>

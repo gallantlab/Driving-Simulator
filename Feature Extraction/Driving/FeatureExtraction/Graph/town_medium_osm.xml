@@ -1,0 +1,1424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<osm units="cm">
+    <bounds minlat="-95248.66" maxlat="98575.00" minlon="-41355.70" maxlon="103749.94" />
+    <node id="0" lon="22910.45" lat="-11244.92" />
+    <node id="1" lon="19128.23" lat="-23475.02" />
+    <node id="2" lon="8401.69" lat="-45955.17" />
+    <node id="3" lon="-34623.72" lat="-6975.16" />
+    <node id="4" lon="82145.00" lat="69010.00" />
+    <node id="5" lon="63255.00" lat="69010.00" />
+    <node id="6" lon="75620.00" lat="69010.00" />
+    <node id="7" lon="69825.00" lat="69010.00" />
+    <node id="8" lon="70876.37" lat="-10328.85" />
+    <node id="9" lon="72577.89" lat="-7002.74" />
+    <node id="10" lon="67385.76" lat="-11461.10" />
+    <node id="11" lon="55079.84" lat="-11475.50" />
+    <node id="12" lon="50417.59" lat="-12672.02" />
+    <node id="13" lon="53285.00" lat="-12404.40" />
+    <node id="14" lon="40787.21" lat="-12003.99" />
+    <node id="15" lon="44150.46" lat="-11985.55" />
+    <node id="16" lon="35503.28" lat="-12085.96" />
+    <node id="17" lon="27616.02" lat="-14250.28" />
+    <node id="18" lon="29445.21" lat="-14241.21" />
+    <node id="19" lon="13778.56" lat="-14155.65" />
+    <node id="20" lon="23184.95" lat="-14382.61" />
+    <node id="21" lon="2999.47" lat="-12089.53" />
+    <node id="22" lon="-3867.46" lat="-12607.03" />
+    <node id="23" lon="48485.00" lat="61545.00" />
+    <node id="24" lon="53400.00" lat="61545.00" />
+    <node id="25" lon="63255.00" lat="61545.00" />
+    <node id="26" lon="-10645.17" lat="-12023.05" />
+    <node id="27" lon="50627.97" lat="-15562.72" />
+    <node id="28" lon="46601.10" lat="-17621.13" />
+    <node id="29" lon="37719.90" lat="-17621.13" />
+    <node id="30" lon="43987.31" lat="-7021.79" />
+    <node id="31" lon="13646.44" lat="-6572.45" />
+    <node id="32" lon="19642.65" lat="-9276.83" />
+    <node id="33" lon="20051.60" lat="-8895.13" />
+    <node id="34" lon="22588.92" lat="-11639.32" />
+    <node id="35" lon="20605.13" lat="-9825.40" />
+    <node id="36" lon="20.00" lat="61585.00" />
+    <node id="37" lon="9870.00" lat="61585.00" />
+    <node id="38" lon="23518.06" lat="-18190.22" />
+    <node id="39" lon="21428.51" lat="-20705.77" />
+    <node id="40" lon="19646.36" lat="-22851.25" />
+    <node id="41" lon="14120.34" lat="-25339.56" />
+    <node id="42" lon="19536.68" lat="-28701.48" />
+    <node id="43" lon="23442.76" lat="-34189.85" />
+    <node id="44" lon="28035.81" lat="-40565.17" />
+    <node id="45" lon="21488.25" lat="-42722.64" />
+    <node id="46" lon="13326.60" lat="-43421.10" />
+    <node id="47" lon="8864.72" lat="-46277.26" />
+    <node id="48" lon="7788.89" lat="-49417.90" />
+    <node id="49" lon="20.00" lat="68150.00" />
+    <node id="50" lon="9870.00" lat="68150.00" />
+    <node id="51" lon="72816.80" lat="-60947.20" />
+    <node id="52" lon="85958.24" lat="-65224.56" />
+    <node id="53" lon="52002.42" lat="-59826.61" />
+    <node id="54" lon="47542.89" lat="-58419.68" />
+    <node id="55" lon="42253.80" lat="-58187.84" />
+    <node id="56" lon="37904.74" lat="-57142.29" />
+    <node id="57" lon="34094.11" lat="-56322.68" />
+    <node id="58" lon="26047.16" lat="-55192.65" />
+    <node id="59" lon="29245.87" lat="-55699.98" />
+    <node id="60" lon="20233.98" lat="-51770.52" />
+    <node id="61" lon="15293.16" lat="-51141.01" />
+    <node id="62" lon="10070.99" lat="-49706.92" />
+    <node id="63" lon="20.00" lat="73105.00" />
+    <node id="64" lon="9870.00" lat="73105.00" />
+    <node id="65" lon="3495.03" lat="-49385.53" />
+    <node id="66" lon="-2920.92" lat="-50745.87" />
+    <node id="67" lon="-1434.15" lat="-49574.47" />
+    <node id="68" lon="-8916.83" lat="-54112.83" />
+    <node id="69" lon="-15539.33" lat="-56091.92" />
+    <node id="70" lon="-12562.96" lat="-55599.07" />
+    <node id="71" lon="-22155.53" lat="-55767.95" />
+    <node id="72" lon="-28699.05" lat="-55169.60" />
+    <node id="73" lon="-32330.06" lat="-55616.24" />
+    <node id="74" lon="-37672.93" lat="-61829.20" />
+    <node id="75" lon="-41355.70" lat="-70693.90" />
+    <node id="76" lon="-35795.59" lat="-78066.03" />
+    <node id="77" lon="-26616.05" lat="-77965.87" />
+    <node id="78" lon="-17834.84" lat="-80141.93" />
+    <node id="79" lon="-6510.24" lat="-45429.73" />
+    <node id="80" lon="-12400.47" lat="-42704.79" />
+    <node id="81" lon="-10302.93" lat="-72598.61" />
+    <node id="82" lon="-5841.76" lat="-77432.70" />
+    <node id="83" lon="-1443.71" lat="-82769.54" />
+    <node id="84" lon="4295.89" lat="-87992.32" />
+    <node id="85" lon="78326.32" lat="-53887.81" />
+    <node id="86" lon="93431.69" lat="-51328.88" />
+    <node id="87" lon="70283.05" lat="-56090.17" />
+    <node id="88" lon="16435.00" lat="41055.00" />
+    <node id="89" lon="8240.00" lat="41055.00" />
+    <node id="90" lon="20.00" lat="41055.00" />
+    <node id="91" lon="16435.00" lat="32855.00" />
+    <node id="92" lon="8240.00" lat="32855.00" />
+    <node id="93" lon="64640.49" lat="-57787.54" />
+    <node id="94" lon="61908.62" lat="-59991.10" />
+    <node id="95" lon="57361.29" lat="-72736.50" />
+    <node id="96" lon="53589.50" lat="-82892.77" />
+    <node id="97" lon="56766.78" lat="-74288.55" />
+    <node id="98" lon="53115.01" lat="-86500.36" />
+    <node id="99" lon="29245.86" lat="-63428.01" />
+    <node id="100" lon="33127.36" lat="-67309.51" />
+    <node id="101" lon="39325.15" lat="-68630.08" />
+    <node id="102" lon="45219.42" lat="-71827.69" />
+    <node id="103" lon="51643.03" lat="-73661.45" />
+    <node id="104" lon="22165.00" lat="25430.00" />
+    <node id="105" lon="42740.00" lat="25430.00" />
+    <node id="106" lon="16435.00" lat="25430.00" />
+    <node id="107" lon="8240.00" lat="25430.00" />
+    <node id="108" lon="65284.74" lat="-74942.28" />
+    <node id="109" lon="81847.03" lat="-76414.33" />
+    <node id="110" lon="-16525.51" lat="-17897.99" />
+    <node id="111" lon="-11076.66" lat="-17897.99" />
+    <node id="112" lon="-20311.25" lat="-15274.01" />
+    <node id="113" lon="-28203.80" lat="-16163.32" />
+    <node id="114" lon="49285.00" lat="30345.00" />
+    <node id="115" lon="74765.00" lat="30345.00" />
+    <node id="116" lon="42740.00" lat="30345.00" />
+    <node id="117" lon="82145.00" lat="30345.00" />
+    <node id="118" lon="74765.00" lat="22190.00" />
+    <node id="119" lon="82145.00" lat="22190.00" />
+    <node id="120" lon="6575.00" lat="-10.00" />
+    <node id="121" lon="11505.00" lat="-10.00" />
+    <node id="122" lon="16435.00" lat="-10.00" />
+    <node id="123" lon="22165.00" lat="-10.00" />
+    <node id="124" lon="49285.00" lat="-10.00" />
+    <node id="125" lon="74765.00" lat="-10.00" />
+    <node id="126" lon="66575.00" lat="-10.00" />
+    <node id="127" lon="55860.00" lat="-10.00" />
+    <node id="128" lon="42740.00" lat="-10.00" />
+    <node id="129" lon="19.99" lat="-10.00" />
+    <node id="130" lon="49285.00" lat="13105.00" />
+    <node id="131" lon="74765.00" lat="13105.00" />
+    <node id="132" lon="66575.00" lat="13105.00" />
+    <node id="133" lon="55860.00" lat="13105.00" />
+    <node id="134" lon="74765.00" lat="5715.00" />
+    <node id="135" lon="66575.00" lat="5715.00" />
+    <node id="136" lon="6575.00" lat="8990.00" />
+    <node id="137" lon="11505.00" lat="8990.00" />
+    <node id="138" lon="16435.00" lat="8990.00" />
+    <node id="139" lon="22165.00" lat="8990.00" />
+    <node id="140" lon="19.99" lat="8990.00" />
+    <node id="141" lon="49285.00" lat="7345.00" />
+    <node id="142" lon="42740.00" lat="7345.00" />
+    <node id="143" lon="74578.04" lat="-485.21" />
+    <node id="144" lon="20.01" lat="98575.00" />
+    <node id="145" lon="82145.01" lat="98575.00" />
+    <node id="146" lon="19705.00" lat="98575.00" />
+    <node id="147" lon="26320.00" lat="98575.00" />
+    <node id="148" lon="36150.00" lat="98575.00" />
+    <node id="149" lon="43535.00" lat="98575.00" />
+    <node id="150" lon="48470.00" lat="98575.00" />
+    <node id="151" lon="54215.00" lat="98575.00" />
+    <node id="152" lon="42740.00" lat="54220.00" />
+    <node id="153" lon="16435.00" lat="54220.00" />
+    <node id="154" lon="-291.59" lat="25765.28" />
+    <node id="155" lon="20.00" lat="78855.00" />
+    <node id="156" lon="20.01" lat="91185.00" />
+    <node id="157" lon="20.00" lat="54220.00" />
+    <node id="158" lon="82145.00" lat="76400.00" />
+    <node id="159" lon="82145.00" lat="82950.00" />
+    <node id="160" lon="82144.99" lat="52.15" />
+    <node id="161" lon="82145.00" lat="54220.00" />
+    <node id="162" lon="9870.00" lat="78855.00" />
+    <node id="163" lon="9870.00" lat="54220.00" />
+    <node id="164" lon="26290.00" lat="54220.00" />
+    <node id="165" lon="36945.00" lat="66525.00" />
+    <node id="166" lon="36945.00" lat="54220.00" />
+    <node id="167" lon="36150.00" lat="90345.00" />
+    <node id="168" lon="43535.00" lat="90345.00" />
+    <node id="169" lon="48485.00" lat="54220.00" />
+    <node id="170" lon="53400.00" lat="54220.00" />
+    <node id="171" lon="63255.00" lat="82950.00" />
+    <node id="172" lon="63255.00" lat="74750.00" />
+    <node id="173" lon="63255.00" lat="54220.00" />
+    <node id="174" lon="75620.00" lat="54220.00" />
+    <node id="175" lon="69825.00" lat="76400.00" />
+    <node id="176" lon="69825.00" lat="82950.00" />
+    <node id="177" lon="74765.00" lat="76400.00" />
+    <node id="178" lon="74765.00" lat="82950.00" />
+    <node id="179" lon="48485.00" lat="66525.00" />
+    <node id="180" lon="48477.50" lat="90780.00" />
+    <node id="181" lon="48485.00" lat="82950.00" />
+    <node id="182" lon="48485.00" lat="74750.00" />
+    <node id="183" lon="26270.00" lat="66525.00" />
+    <node id="184" lon="26295.00" lat="90622.50" />
+    <node id="185" lon="26270.00" lat="78855.00" />
+    <node id="186" lon="19705.00" lat="78855.00" />
+    <node id="187" lon="19705.00" lat="91185.00" />
+    <node id="188" lon="54215.00" lat="82950.00" />
+    <node id="189" lon="-7901.89" lat="23873.90" />
+    <node id="190" lon="-8225.23" lat="19231.77" />
+    <node id="191" lon="-11470.11" lat="15410.89" />
+    <node id="192" lon="-11774.52" lat="10470.60" />
+    <node id="193" lon="-8793.24" lat="6917.65" />
+    <node id="194" lon="-9595.84" lat="1817.72" />
+    <node id="195" lon="-11408.73" lat="-4843.31" />
+    <node id="196" lon="-10864.85" lat="-11525.54" />
+    <node id="197" lon="-11514.37" lat="-18265.53" />
+    <node id="198" lon="-14621.47" lat="-24529.90" />
+    <node id="199" lon="-19255.46" lat="-29199.50" />
+    <node id="200" lon="-19255.46" lat="-32917.53" />
+    <node id="201" lon="-14887.63" lat="-37370.40" />
+    <node id="202" lon="-12018.63" lat="-44506.43" />
+    <node id="203" lon="-13030.04" lat="-48030.41" />
+    <node id="204" lon="-12522.32" lat="-57597.67" />
+    <node id="205" lon="-13893.47" lat="-66998.86" />
+    <node id="206" lon="-17875.07" lat="-75512.22" />
+    <node id="207" lon="-17551.01" lat="-83366.16" />
+    <node id="208" lon="-14519.15" lat="-85784.34" />
+    <node id="209" lon="-6899.01" lat="-85236.86" />
+    <node id="210" lon="650.25" lat="-87909.49" />
+    <node id="211" lon="6083.23" lat="-88663.49" />
+    <node id="212" lon="14351.35" lat="-89435.84" />
+    <node id="213" lon="21892.09" lat="-95235.31" />
+    <node id="214" lon="32391.47" lat="-95248.66" />
+    <node id="215" lon="37900.75" lat="-91496.97" />
+    <node id="216" lon="44211.06" lat="-88849.79" />
+    <node id="217" lon="50812.45" lat="-87142.63" />
+    <node id="218" lon="64895.75" lat="-87953.60" />
+    <node id="219" lon="76629.10" lat="-88945.84" />
+    <node id="220" lon="80948.77" lat="-81222.20" />
+    <node id="221" lon="87152.87" lat="-61435.66" />
+    <node id="222" lon="90751.15" lat="-54523.43" />
+    <node id="223" lon="100707.62" lat="-42657.76" />
+    <node id="224" lon="103663.03" lat="-38345.11" />
+    <node id="225" lon="103749.94" lat="-33528.11" />
+    <node id="226" lon="100141.41" lat="-24205.77" />
+    <node id="227" lon="98318.22" lat="-19378.58" />
+    <node id="228" lon="96592.68" lat="-14485.90" />
+    <node id="229" lon="94223.60" lat="-9818.86" />
+    <node id="230" lon="92531.15" lat="-5001.07" />
+    <node id="231" lon="88659.92" lat="-1098.83" />
+    <way id="0">
+        <nd ref="4" />
+        <nd ref="6" />
+        <nd ref="7" />
+        <nd ref="5" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Kearny" />
+    </way>
+    <way id="1">
+        <nd ref="8" />
+        <nd ref="9" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="2">
+        <nd ref="10" />
+        <nd ref="8" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="3">
+        <nd ref="10" />
+        <nd ref="11" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="4">
+        <nd ref="12" />
+        <nd ref="13" />
+        <nd ref="11" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="5">
+        <nd ref="12" />
+        <nd ref="15" />
+        <nd ref="14" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="6">
+        <nd ref="14" />
+        <nd ref="16" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="7">
+        <nd ref="16" />
+        <nd ref="18" />
+        <nd ref="17" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="8">
+        <nd ref="19" />
+        <nd ref="20" />
+        <nd ref="17" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="9">
+        <nd ref="19" />
+        <nd ref="21" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="10">
+        <nd ref="21" />
+        <nd ref="22" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="11">
+        <nd ref="25" />
+        <nd ref="24" />
+        <nd ref="23" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Sutter" />
+    </way>
+    <way id="12">
+        <nd ref="22" />
+        <nd ref="26" />
+        <nd ref="196" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="13">
+        <nd ref="27" />
+        <nd ref="13" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 22" />
+    </way>
+    <way id="14">
+        <nd ref="27" />
+        <nd ref="28" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 22" />
+    </way>
+    <way id="15">
+        <nd ref="28" />
+        <nd ref="29" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 22" />
+    </way>
+    <way id="16">
+        <nd ref="18" />
+        <nd ref="29" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 22" />
+    </way>
+    <way id="17">
+        <nd ref="30" />
+        <nd ref="128" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 21" />
+    </way>
+    <way id="18">
+        <nd ref="15" />
+        <nd ref="30" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 21" />
+    </way>
+    <way id="19">
+        <nd ref="121" />
+        <nd ref="31" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="20">
+        <nd ref="31" />
+        <nd ref="32" />
+        <nd ref="33" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="21">
+        <nd ref="32" />
+        <nd ref="35" />
+        <nd ref="34" />
+        <nd ref="0" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="22">
+        <nd ref="37" />
+        <nd ref="36" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Spring" />
+    </way>
+    <way id="23">
+        <nd ref="38" />
+        <nd ref="20" />
+        <nd ref="34" />
+        <nd ref="0" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="24">
+        <nd ref="38" />
+        <nd ref="39" />
+        <nd ref="40" />
+        <nd ref="1" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="25">
+        <nd ref="38" />
+        <nd ref="39" />
+        <nd ref="40" />
+        <nd ref="1" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="26">
+        <nd ref="40" />
+        <nd ref="41" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="27">
+        <nd ref="41" />
+        <nd ref="42" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="28">
+        <nd ref="42" />
+        <nd ref="43" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="29">
+        <nd ref="43" />
+        <nd ref="44" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="30">
+        <nd ref="44" />
+        <nd ref="45" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="31">
+        <nd ref="45" />
+        <nd ref="46" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="32">
+        <nd ref="46" />
+        <nd ref="47" />
+        <nd ref="2" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="33">
+        <nd ref="48" />
+        <nd ref="47" />
+        <nd ref="2" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 19" />
+    </way>
+    <way id="34">
+        <nd ref="50" />
+        <nd ref="49" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="King" />
+    </way>
+    <way id="35">
+        <nd ref="51" />
+        <nd ref="52" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="36">
+        <nd ref="51" />
+        <nd ref="94" />
+        <nd ref="53" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="37">
+        <nd ref="53" />
+        <nd ref="54" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="38">
+        <nd ref="54" />
+        <nd ref="55" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="39">
+        <nd ref="56" />
+        <nd ref="55" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="40">
+        <nd ref="56" />
+        <nd ref="57" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="41">
+        <nd ref="57" />
+        <nd ref="59" />
+        <nd ref="58" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="42">
+        <nd ref="58" />
+        <nd ref="60" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="43">
+        <nd ref="61" />
+        <nd ref="60" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="44">
+        <nd ref="61" />
+        <nd ref="62" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="45">
+        <nd ref="64" />
+        <nd ref="63" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Reade" />
+    </way>
+    <way id="46">
+        <nd ref="65" />
+        <nd ref="48" />
+        <nd ref="62" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="47">
+        <nd ref="65" />
+        <nd ref="67" />
+        <nd ref="66" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="48">
+        <nd ref="66" />
+        <nd ref="68" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="49">
+        <nd ref="68" />
+        <nd ref="70" />
+        <nd ref="69" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="50">
+        <nd ref="69" />
+        <nd ref="71" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="51">
+        <nd ref="71" />
+        <nd ref="72" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="52">
+        <nd ref="72" />
+        <nd ref="73" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="53">
+        <nd ref="73" />
+        <nd ref="74" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="54">
+        <nd ref="74" />
+        <nd ref="75" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="55">
+        <nd ref="76" />
+        <nd ref="75" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="56">
+        <nd ref="76" />
+        <nd ref="77" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="57">
+        <nd ref="78" />
+        <nd ref="77" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 30" />
+    </way>
+    <way id="58">
+        <nd ref="79" />
+        <nd ref="67" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 317" />
+    </way>
+    <way id="59">
+        <nd ref="79" />
+        <nd ref="80" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 317" />
+    </way>
+    <way id="60">
+        <nd ref="205" />
+        <nd ref="81" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 117" />
+    </way>
+    <way id="61">
+        <nd ref="82" />
+        <nd ref="81" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 117" />
+    </way>
+    <way id="62">
+        <nd ref="82" />
+        <nd ref="83" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 117" />
+    </way>
+    <way id="63">
+        <nd ref="83" />
+        <nd ref="84" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 117" />
+    </way>
+    <way id="64">
+        <nd ref="85" />
+        <nd ref="86" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 217" />
+    </way>
+    <way id="65">
+        <nd ref="85" />
+        <nd ref="87" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 217" />
+    </way>
+    <way id="66">
+        <nd ref="90" />
+        <nd ref="89" />
+        <nd ref="88" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="MacDougal" />
+    </way>
+    <way id="67">
+        <nd ref="91" />
+        <nd ref="92" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Stuyvesant" />
+    </way>
+    <way id="68">
+        <nd ref="87" />
+        <nd ref="93" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 217" />
+    </way>
+    <way id="69">
+        <nd ref="93" />
+        <nd ref="94" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 217" />
+    </way>
+    <way id="70">
+        <nd ref="94" />
+        <nd ref="95" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 217" />
+    </way>
+    <way id="71">
+        <nd ref="96" />
+        <nd ref="97" />
+        <nd ref="95" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 217" />
+    </way>
+    <way id="72">
+        <nd ref="96" />
+        <nd ref="98" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 217" />
+    </way>
+    <way id="73">
+        <nd ref="59" />
+        <nd ref="99" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 32" />
+    </way>
+    <way id="74">
+        <nd ref="99" />
+        <nd ref="100" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 32" />
+    </way>
+    <way id="75">
+        <nd ref="101" />
+        <nd ref="100" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 32" />
+    </way>
+    <way id="76">
+        <nd ref="101" />
+        <nd ref="102" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 32" />
+    </way>
+    <way id="77">
+        <nd ref="102" />
+        <nd ref="103" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 32" />
+    </way>
+    <way id="78">
+        <nd ref="154" />
+        <nd ref="107" />
+        <nd ref="106" />
+        <nd ref="104" />
+        <nd ref="105" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Van Ness" />
+    </way>
+    <way id="79">
+        <nd ref="108" />
+        <nd ref="97" />
+        <nd ref="103" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 32" />
+    </way>
+    <way id="80">
+        <nd ref="108" />
+        <nd ref="109" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 32" />
+    </way>
+    <way id="81">
+        <nd ref="123" />
+        <nd ref="33" />
+        <nd ref="35" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 219" />
+    </way>
+    <way id="82">
+        <nd ref="110" />
+        <nd ref="197" />
+        <nd ref="111" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 26" />
+    </way>
+    <way id="83">
+        <nd ref="110" />
+        <nd ref="112" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 26" />
+    </way>
+    <way id="84">
+        <nd ref="112" />
+        <nd ref="113" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 26" />
+    </way>
+    <way id="85">
+        <nd ref="3" />
+        <nd ref="113" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 26" />
+    </way>
+    <way id="86">
+        <nd ref="117" />
+        <nd ref="115" />
+        <nd ref="114" />
+        <nd ref="116" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Van Cortlandt" />
+    </way>
+    <way id="87">
+        <nd ref="119" />
+        <nd ref="118" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Elm" />
+    </way>
+    <way id="88">
+        <nd ref="129" />
+        <nd ref="120" />
+        <nd ref="121" />
+        <nd ref="122" />
+        <nd ref="123" />
+        <nd ref="128" />
+        <nd ref="124" />
+        <nd ref="127" />
+        <nd ref="126" />
+        <nd ref="143" />
+        <nd ref="125" />
+        <nd ref="160" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Balboa" />
+    </way>
+    <way id="89">
+        <nd ref="131" />
+        <nd ref="132" />
+        <nd ref="133" />
+        <nd ref="130" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Irving" />
+    </way>
+    <way id="90">
+        <nd ref="134" />
+        <nd ref="135" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Sullivan" />
+    </way>
+    <way id="91">
+        <nd ref="140" />
+        <nd ref="136" />
+        <nd ref="137" />
+        <nd ref="138" />
+        <nd ref="139" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Mulberry" />
+    </way>
+    <way id="92">
+        <nd ref="141" />
+        <nd ref="142" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Clipper" />
+    </way>
+    <way id="93">
+        <nd ref="136" />
+        <nd ref="120" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Mott" />
+    </way>
+    <way id="94">
+        <nd ref="121" />
+        <nd ref="137" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Delancey" />
+    </way>
+    <way id="95">
+        <nd ref="138" />
+        <nd ref="122" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Francisco" />
+    </way>
+    <way id="96">
+        <nd ref="123" />
+        <nd ref="139" />
+        <nd ref="104" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Walnut" />
+    </way>
+    <way id="97">
+        <nd ref="114" />
+        <nd ref="130" />
+        <nd ref="141" />
+        <nd ref="124" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Cedar" />
+    </way>
+    <way id="98">
+        <nd ref="115" />
+        <nd ref="118" />
+        <nd ref="131" />
+        <nd ref="134" />
+        <nd ref="125" />
+        <nd ref="143" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Electric" />
+    </way>
+    <way id="99">
+        <nd ref="145" />
+        <nd ref="151" />
+        <nd ref="150" />
+        <nd ref="149" />
+        <nd ref="148" />
+        <nd ref="147" />
+        <nd ref="146" />
+        <nd ref="144" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Geary" />
+    </way>
+    <way id="100">
+        <nd ref="132" />
+        <nd ref="135" />
+        <nd ref="126" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Day" />
+    </way>
+    <way id="101">
+        <nd ref="133" />
+        <nd ref="127" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Valley" />
+    </way>
+    <way id="102">
+        <nd ref="128" />
+        <nd ref="142" />
+        <nd ref="105" />
+        <nd ref="116" />
+        <nd ref="152" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Atlantic" />
+    </way>
+    <way id="103">
+        <nd ref="153" />
+        <nd ref="88" />
+        <nd ref="91" />
+        <nd ref="106" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Pacific" />
+    </way>
+    <way id="104">
+        <nd ref="89" />
+        <nd ref="92" />
+        <nd ref="107" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Duboce" />
+    </way>
+    <way id="105">
+        <nd ref="129" />
+        <nd ref="140" />
+        <nd ref="154" />
+        <nd ref="90" />
+        <nd ref="157" />
+        <nd ref="36" />
+        <nd ref="49" />
+        <nd ref="63" />
+        <nd ref="155" />
+        <nd ref="156" />
+        <nd ref="144" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Park" />
+    </way>
+    <way id="106">
+        <nd ref="160" />
+        <nd ref="119" />
+        <nd ref="117" />
+        <nd ref="161" />
+        <nd ref="4" />
+        <nd ref="158" />
+        <nd ref="159" />
+        <nd ref="145" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Columbus" />
+    </way>
+    <way id="107">
+        <nd ref="163" />
+        <nd ref="37" />
+        <nd ref="50" />
+        <nd ref="64" />
+        <nd ref="162" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Broadway" />
+    </way>
+    <way id="108">
+        <nd ref="183" />
+        <nd ref="164" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Canal" />
+    </way>
+    <way id="109">
+        <nd ref="165" />
+        <nd ref="166" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Water" />
+    </way>
+    <way id="110">
+        <nd ref="184" />
+        <nd ref="167" />
+        <nd ref="168" />
+        <nd ref="180" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Lake Park S" />
+    </way>
+    <way id="111">
+        <nd ref="179" />
+        <nd ref="23" />
+        <nd ref="169" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Pine" />
+    </way>
+    <way id="112">
+        <nd ref="170" />
+        <nd ref="24" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Laguna" />
+    </way>
+    <way id="113">
+        <nd ref="171" />
+        <nd ref="172" />
+        <nd ref="5" />
+        <nd ref="25" />
+        <nd ref="173" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Chambers" />
+    </way>
+    <way id="114">
+        <nd ref="6" />
+        <nd ref="174" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Filbert" />
+    </way>
+    <way id="115">
+        <nd ref="7" />
+        <nd ref="175" />
+        <nd ref="176" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Greenwich" />
+    </way>
+    <way id="116">
+        <nd ref="177" />
+        <nd ref="178" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Baker" />
+    </way>
+    <way id="117">
+        <nd ref="158" />
+        <nd ref="177" />
+        <nd ref="175" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Bedford" />
+    </way>
+    <way id="118">
+        <nd ref="179" />
+        <nd ref="182" />
+        <nd ref="181" />
+        <nd ref="180" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Lake Park E" />
+    </way>
+    <way id="119">
+        <nd ref="183" />
+        <nd ref="185" />
+        <nd ref="184" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Lake Park W" />
+    </way>
+    <way id="120">
+        <nd ref="186" />
+        <nd ref="187" />
+        <nd ref="146" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Post" />
+    </way>
+    <way id="121">
+        <nd ref="179" />
+        <nd ref="165" />
+        <nd ref="183" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Lake Park N" />
+    </way>
+    <way id="122">
+        <nd ref="147" />
+        <nd ref="184" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Canal" />
+    </way>
+    <way id="123">
+        <nd ref="148" />
+        <nd ref="167" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Scott" />
+    </way>
+    <way id="124">
+        <nd ref="149" />
+        <nd ref="168" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Christopher" />
+    </way>
+    <way id="125">
+        <nd ref="150" />
+        <nd ref="180" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Pine" />
+    </way>
+    <way id="126">
+        <nd ref="151" />
+        <nd ref="188" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Fillmore" />
+    </way>
+    <way id="127">
+        <nd ref="154" />
+        <nd ref="189" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="128">
+        <nd ref="189" />
+        <nd ref="190" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="129">
+        <nd ref="190" />
+        <nd ref="191" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="130">
+        <nd ref="191" />
+        <nd ref="192" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="131">
+        <nd ref="192" />
+        <nd ref="193" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="132">
+        <nd ref="155" />
+        <nd ref="162" />
+        <nd ref="186" />
+        <nd ref="185" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Whitehall" />
+    </way>
+    <way id="133">
+        <nd ref="193" />
+        <nd ref="194" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="134">
+        <nd ref="194" />
+        <nd ref="195" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="135">
+        <nd ref="195" />
+        <nd ref="196" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="136">
+        <nd ref="196" />
+        <nd ref="26" />
+        <nd ref="111" />
+        <nd ref="197" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="137">
+        <nd ref="198" />
+        <nd ref="197" />
+        <nd ref="111" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="138">
+        <nd ref="198" />
+        <nd ref="199" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="139">
+        <nd ref="199" />
+        <nd ref="200" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="140">
+        <nd ref="200" />
+        <nd ref="201" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="141">
+        <nd ref="202" />
+        <nd ref="80" />
+        <nd ref="201" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="142">
+        <nd ref="202" />
+        <nd ref="203" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="143">
+        <nd ref="187" />
+        <nd ref="156" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Elizabeth" />
+    </way>
+    <way id="144">
+        <nd ref="203" />
+        <nd ref="70" />
+        <nd ref="204" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="145">
+        <nd ref="204" />
+        <nd ref="205" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="146">
+        <nd ref="205" />
+        <nd ref="206" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="147">
+        <nd ref="206" />
+        <nd ref="78" />
+        <nd ref="207" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="148">
+        <nd ref="207" />
+        <nd ref="208" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="149">
+        <nd ref="209" />
+        <nd ref="208" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="150">
+        <nd ref="210" />
+        <nd ref="209" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="151">
+        <nd ref="210" />
+        <nd ref="84" />
+        <nd ref="211" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="152">
+        <nd ref="211" />
+        <nd ref="212" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="153">
+        <nd ref="213" />
+        <nd ref="212" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="154">
+        <nd ref="181" />
+        <nd ref="188" />
+        <nd ref="171" />
+        <nd ref="176" />
+        <nd ref="178" />
+        <nd ref="159" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Lafayette" />
+    </way>
+    <way id="155">
+        <nd ref="214" />
+        <nd ref="213" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="156">
+        <nd ref="214" />
+        <nd ref="215" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="157">
+        <nd ref="215" />
+        <nd ref="216" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="158">
+        <nd ref="216" />
+        <nd ref="217" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="159">
+        <nd ref="218" />
+        <nd ref="98" />
+        <nd ref="217" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="160">
+        <nd ref="218" />
+        <nd ref="219" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="161">
+        <nd ref="220" />
+        <nd ref="219" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="162">
+        <nd ref="220" />
+        <nd ref="109" />
+        <nd ref="52" />
+        <nd ref="221" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="163">
+        <nd ref="221" />
+        <nd ref="222" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="164">
+        <nd ref="223" />
+        <nd ref="86" />
+        <nd ref="222" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="165">
+        <nd ref="172" />
+        <nd ref="182" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Turk" />
+    </way>
+    <way id="166">
+        <nd ref="223" />
+        <nd ref="224" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="167">
+        <nd ref="224" />
+        <nd ref="225" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="168">
+        <nd ref="225" />
+        <nd ref="226" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="169">
+        <nd ref="226" />
+        <nd ref="227" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="170">
+        <nd ref="227" />
+        <nd ref="228" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="171">
+        <nd ref="228" />
+        <nd ref="229" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="172">
+        <nd ref="229" />
+        <nd ref="230" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="173">
+        <nd ref="230" />
+        <nd ref="231" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="174">
+        <nd ref="160" />
+        <nd ref="231" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 17" />
+    </way>
+    <way id="175">
+        <nd ref="9" />
+        <nd ref="143" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="CR 20" />
+    </way>
+    <way id="176">
+        <nd ref="157" />
+        <nd ref="163" />
+        <nd ref="153" />
+        <nd ref="164" />
+        <nd ref="166" />
+        <nd ref="152" />
+        <nd ref="169" />
+        <nd ref="170" />
+        <nd ref="173" />
+        <nd ref="174" />
+        <nd ref="161" />
+        <tag k="highway" v="primary" />
+        <tag k="name" v="Market" />
+    </way>
+</osm>

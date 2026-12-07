@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driving-utilities"
+version = "0.1.0"
+description = "Log parsing and feature extraction for the driving fMRI experiments"
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+	"numpy",
+	"scipy",
+	"shapely",
+	"scikit-image",
+	"scikit-learn",
+	"lxml",
+	"xmltodict",
+	"networkx",
+	"matplotlib",
+	"opencv-python",
+]
+
+[project.optional-dependencies]
+cloud = ["cottoncandy"]
+plotting = ["plotly"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["Driving", "Driving.*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.npy", "*.xml", "*.png", "*.log"]
