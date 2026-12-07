@@ -9,7 +9,6 @@
 #define LOCTEXT_NAMESPACE "FCarlaModule"
 
 DEFINE_LOG_CATEGORY(LogCarla);
-DEFINE_LOG_CATEGORY(LogCarlaServer);
 DEFINE_LOG_CATEGORY(LogFMRI);
 
 void FCarlaModule::StartupModule()

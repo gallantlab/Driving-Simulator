@@ -8,24 +8,11 @@
 
 #include "Sensor/SensorDataSink.h"
 
-/// Sends the sensor data to the client.
+/// Stub left in place of the sink that sent sensor data to the client.
 class FServerSensorDataSink : public ISensorDataSink {
 public:
 
-  void SetServer(TSharedPtr<FCarlaServer> InServer)
-  {
-    Server = InServer;
-  }
-
   virtual void Write(const FSensorDataView &SensorData) final
   {
-    auto Ptr = Server.Pin();
-    if (Ptr.IsValid()) {
-      Ptr->SendSensorData(SensorData);
-    }
   }
-
-private:
-
-  TWeakPtr<FCarlaServer> Server;
 };

@@ -60,48 +60,9 @@ Set `UE4_ROOT` to the path of the Unreal Engine repository, either in the curren
 export UE4_ROOT=<path to Unreal Engine repository>
 ```
 
-### Setup.sh
-Modify the `Setup.sh` script with the following changes:
-
-* Remove the `wget` line that downloads Boost. The Boost download returns a 403 Forbidden error (see `README.md`), so download the Boost archive manually and place it in the directory the script expects.
-* Comment out `-stdlib=libc++ -I../llvm-install/include/c++/v1` in `BOOST_CFLAGS`.
-* Comment out `-stdlib=libc++ -L../llvm-install/lib` in `BOOST_LFLAGS`.
-* Remove `-stdlib=libc++ -I$PWD/../llvm-install/include/c++/v1` from `CXXFLAGS`.
-* Remove `-stdlib=libc++` from `LDFLAGS`.
-* Remove `-stdlib=libc++ -I$PWD/../llvm-install/include/c++/v1` from `-DCMAKE_CXX_FLAGS`.
-
-If the google-test build fails looking for `__builtin_fabsf128(__x)`, replace the `-DCMAKE_CXX_FLAGS` value with the following, which uses the clang 3.9 standard library rather than the system standard library.
-
-```
--DCMAKE_CXX_FLAGS="-Wl,-L$PWD/../llvm-install/lib -stdlib=libc++ -nostdinc++ -I/opt/clang-3.9/include/c++/v1"
-```
-
-### Util/Protoc.sh
-
-The script fails because its output directories do not exist. Add the following lines after `PROTOBUF_PY_OUT_DIR` and `PROTOBUF_CPP_OUT_DIR` are defined.
-
-```bash
-mkdir -p $PROTOBUF_PY_OUT_DIR
-mkdir -p $PROTOBUF_CPP_OUT_DIR
-```
-
-### Util/cmake/CarlaServer/CMakeLists.txt
-
-Comment out the following lines.
-
-```cmake
-set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -stdlib=libc++")
-include_directories("${CARLA_LIBCXX_INSTALL_PATH}/include/c++/v1")
-link_directories("${CARLA_LIBCXX_INSTALL_PATH}/lib")
-```
-
 ### Update.sh
 
 A non-Gallant Lab user should user `Utils/download_from_gdrive.py` to get assets.
-
-### Rebuild.sh
-
-Building CarlaServer does not work reliably. Comment out `make debug && make release` on line 71, and copy the `Util/CarlaServer` directory from Zhang's existing build.
 
 ## Other build errors
 

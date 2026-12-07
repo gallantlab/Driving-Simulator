@@ -27,12 +27,6 @@ for %%G in (
 )
 
 echo.
-echo %FILE_N% Building carlaserver...
-make clean & make
-
-if errorlevel 1 goto compiling_error
-
-echo.
 echo %FILE_N% Launch editor...
 start %CARLA_FOLDER%CarlaUE4.uproject
 
@@ -45,12 +39,6 @@ start %CARLA_FOLDER%CarlaUE4.uproject
 	echo %FILE_N%              - Make sure "git" is installed.
 	echo %FILE_N%              - Make sure it is available on your Windows "path".
 	goto bad_exit
-
-:compiling_error
-	echo.
-	echo.
-	echo %FILE_N% Error while compiling carlaserver
-	goto eof
 
 :eof
 	endlocal

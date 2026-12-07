@@ -8,10 +8,7 @@
 
 #include "Game/CarlaGameControllerBase.h"
 
-class FCarlaServer;
-class FServerSensorDataSink;
-
-/// Implements remote control of game and player.
+/// Stub left in place of the remote control of game and player.
 class FServerGameController : public ICarlaGameControllerBase
 {
 public:
@@ -31,14 +28,4 @@ public:
   virtual void Tick(float DeltaSeconds) final;
 
   virtual void SetPlayerStartIndex(int startIndex) final;
-
-private:
-
-  void RestartLevel();
-
-  const TSharedPtr<FServerSensorDataSink> DataSink;
-
-  TSharedPtr<FCarlaServer> Server;
-
-  UCarlaSettings *CarlaSettings = nullptr;
 };

@@ -42,11 +42,7 @@ Much of the code was developed directly on top of Carla 0.8.4, so there are a lo
 
 Useful links and tips for common problems when building from source
 - [UE4_ROOT is not defined](https://github.com/carla-simulator/carla/issues/658)
-- ['carla/carla_server.h' file not found](https://github.com/carla-simulator/carla/issues/146)
 - [clang++:not found](https://github.com/carla-simulator/carla/issues/2635)
-- [Finishing your build](https://carla.readthedocs.io/en/stable/carla_server/)
-- [Boost 403 Forbidden](https://github.com/carla-simulator/carla/issues/2664)
-- If `..PythonClient/` directory is not found, manually mkdir
 
 Note that because of licensing, we cannot include many of assets used to create the map in the compiled version of the driving simulator. Please get in touch if you would like to work out a way to get these assets.
 

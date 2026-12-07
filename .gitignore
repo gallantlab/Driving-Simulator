@@ -1,6 +1,5 @@
 Dist
 Doxygen
-PythonClient/dist
 Util/Build
 .idea/
 *.VC.db
@@ -8,9 +7,6 @@ Util/Build
 *.egg-info
 *.kdev4
 *.log
-*.pb.cc
-*.pb.h
-*.pid
 *.pri
 *.pro
 *.py[cod]

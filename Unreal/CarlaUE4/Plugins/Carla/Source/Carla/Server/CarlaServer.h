@@ -12,10 +12,11 @@ class ACarlaPlayerState;
 class APlayerStart;
 class FSensorDataView;
 class FString;
+class UAgentComponent;
 class USensorDescription;
 struct FVehicleControl;
 
-/// Wrapper around carla_server API.
+/// Stub left in place of the carla_server API wrapper.
 class FCarlaServer
 {
 public:
@@ -30,8 +31,6 @@ public:
 
   ~FCarlaServer();
 
-  /// Connect with the client, block until the client connects or the time-out
-  /// is met.
   ErrorCode Connect();
 
   ErrorCode ReadNewEpisode(FString &IniFile, bool bBlocking);
@@ -48,20 +47,10 @@ public:
 
   ErrorCode ReadControl(FVehicleControl &Control, bool bBlocking);
 
-  /// Enqueues sensor data to be sent to the client. It is safe to call this
-  /// function from a different thread.
   ErrorCode SendSensorData(const FSensorDataView &Data);
 
   ErrorCode SendMeasurements(
       const ACarlaPlayerState &PlayerState,
       const TArray<const UAgentComponent *> &Agents,
       bool bSendNonPlayerAgentsInfo);
-
-private:
-
-  const uint32 WorldPort;
-
-  const uint32 TimeOut;
-
-  void* const Server;
 };

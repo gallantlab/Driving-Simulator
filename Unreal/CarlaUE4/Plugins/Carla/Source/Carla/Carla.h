@@ -14,7 +14,6 @@
 #include "Util/NonCopyable.h"
 
 DECLARE_LOG_CATEGORY_EXTERN(LogCarla, Log, All);
-DECLARE_LOG_CATEGORY_EXTERN(LogCarlaServer, Log, All);
 
 DECLARE_LOG_CATEGORY_EXTERN(LogFMRI, Log, All);
 
